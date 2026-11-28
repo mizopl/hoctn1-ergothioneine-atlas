@@ -1,0 +1,498 @@
+{
+  "campaign_id": "hoctn1-atlas",
+  "target": "hoctn1-ergothioneine",
+  "bet_id": "L-HE-003",
+  "protocol_note": "Exact Bet #2 protocol (AMBER ff14SB + OpenFF Sage 2.2.0 + AmberTools AM1-BCC + explicit TIP3P 0.15 M NaCl, PCA orthorhombic box ~57k atoms, soft outer-TM scaffold CA restraints; NOT a full POPC lipid bilayer). Independent random seeds: rep1=42 (Bet #2), rep2=102, rep3=103.",
+  "new_bet3_trajectories_completed": 8,
+  "new_bet3_production_ns": 80.0,
+  "total_campaign_md_trajectories": 24,
+  "total_campaign_md_ns": 240.0,
+  "all_new_cuda_verified": true,
+  "all_new_holo_am1bcc": true,
+  "wt_9wty_n1_reference": {
+    "note": "Single 10 ns outward-open WT_9WTY reference trajectory from Bet #2 (n=1, seed=42)",
+    "D165_R457_min_A": 2.788,
+    "D165_R457_le35A_pct": 100.0,
+    "D165_R169_le35A_pct": 23.0,
+    "CA_169_457_A": 10.45
+  },
+  "systems_n3": {
+    "WT__ERGOTHIONEINE_CRYO": {
+      "base_job_id": "WT__ERGOTHIONEINE_CRYO",
+      "state_pdb": "9WTX",
+      "n_replicates": 3,
+      "seeds": [
+        42,
+        102,
+        103
+      ],
+      "total_ns": 30.0,
+      "all_cuda": true,
+      "all_am1bcc_if_holo": true,
+      "mean_speed_ns_day": 376.0,
+      "lig_rmsd_start_last50_A": {
+        "n": 3,
+        "mean": 3.024,
+        "sd": 1.254,
+        "min": 2.071,
+        "max": 4.444,
+        "values": [
+          2.556,
+          2.071,
+          4.444
+        ]
+      },
+      "lig_rmsd_eq_last50_A": {
+        "n": 3,
+        "mean": 2.241,
+        "sd": 0.955,
+        "min": 1.424,
+        "max": 3.291,
+        "values": [
+          3.291,
+          1.424,
+          2.007
+        ]
+      },
+      "lig_com_drift_last50_A": {
+        "n": 3,
+        "mean": 2.492,
+        "sd": 1.386,
+        "min": 1.475,
+        "max": 4.071,
+        "values": [
+          1.929,
+          1.475,
+          4.071
+        ]
+      },
+      "d_R469_neg_last50_A": {
+        "n": 3,
+        "mean": 4.619,
+        "sd": 1.475,
+        "min": 3.128,
+        "max": 6.078,
+        "values": [
+          4.652,
+          3.128,
+          6.078
+        ]
+      },
+      "r469_sb_le35A_pct": {
+        "n": 3,
+        "mean": 45.833,
+        "sd": 42.771,
+        "min": 8.5,
+        "max": 92.5,
+        "values": [
+          36.5,
+          92.5,
+          8.5
+        ]
+      },
+      "pocket_waters_le4A": {
+        "n": 3,
+        "mean": 10.143,
+        "sd": 2.09,
+        "min": 8.59,
+        "max": 12.52,
+        "values": [
+          12.52,
+          8.59,
+          9.32
+        ]
+      },
+      "site_R344_waters_le5A": {
+        "n": 3,
+        "mean": 5.673,
+        "sd": 1.042,
+        "min": 4.47,
+        "max": 6.29,
+        "values": [
+          4.47,
+          6.26,
+          6.29
+        ]
+      },
+      "site_R207_waters_le5A": {
+        "n": 3,
+        "mean": 3.137,
+        "sd": 0.414,
+        "min": 2.66,
+        "max": 3.4,
+        "values": [
+          3.4,
+          2.66,
+          3.35
+        ]
+      }
+    },
+    "R457S_9WTY__APO_LATCH": {
+      "base_job_id": "R457S_9WTY__APO_LATCH",
+      "state_pdb": "9WTY",
+      "n_replicates": 3,
+      "seeds": [
+        42,
+        102,
+        103
+      ],
+      "total_ns": 30.0,
+      "all_cuda": true,
+      "all_am1bcc_if_holo": true,
+      "mean_speed_ns_day": 368.6,
+      "latch_D165_457_min_A": {
+        "n": 3,
+        "mean": 6.379,
+        "sd": 0.387,
+        "min": 6.043,
+        "max": 6.802,
+        "values": [
+          6.043,
+          6.802,
+          6.292
+        ]
+      },
+      "latch_D165_457_le35A_pct": {
+        "n": 3,
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "latch_D165_R169_min_A": {
+        "n": 3,
+        "mean": 4.808,
+        "sd": 0.142,
+        "min": 4.658,
+        "max": 4.94,
+        "values": [
+          4.825,
+          4.658,
+          4.94
+        ]
+      },
+      "latch_D165_R169_le35A_pct": {
+        "n": 3,
+        "mean": 1.5,
+        "sd": 2.179,
+        "min": 0.0,
+        "max": 4.0,
+        "values": [
+          0.5,
+          4.0,
+          0.0
+        ]
+      },
+      "latch_CA_169_457_A": {
+        "n": 3,
+        "mean": 11.993,
+        "sd": 0.097,
+        "min": 11.912,
+        "max": 12.101,
+        "values": [
+          11.912,
+          11.967,
+          12.101
+        ]
+      },
+      "latch_local_ca_rmsd_A": {
+        "n": 3,
+        "mean": 0.889,
+        "sd": 0.048,
+        "min": 0.85,
+        "max": 0.942,
+        "values": [
+          0.85,
+          0.874,
+          0.942
+        ]
+      },
+      "site_R344_waters_le5A": {
+        "n": 3,
+        "mean": 6.87,
+        "sd": 0.901,
+        "min": 5.84,
+        "max": 7.51,
+        "values": [
+          5.84,
+          7.51,
+          7.26
+        ]
+      }
+    },
+    "Q207R__ERGOTHIONEINE_CRYO": {
+      "base_job_id": "Q207R__ERGOTHIONEINE_CRYO",
+      "state_pdb": "9WTX",
+      "n_replicates": 3,
+      "seeds": [
+        42,
+        102,
+        103
+      ],
+      "total_ns": 30.0,
+      "all_cuda": true,
+      "all_am1bcc_if_holo": true,
+      "mean_speed_ns_day": 349.6,
+      "lig_rmsd_start_last50_A": {
+        "n": 3,
+        "mean": 4.579,
+        "sd": 0.064,
+        "min": 4.536,
+        "max": 4.653,
+        "values": [
+          4.536,
+          4.548,
+          4.653
+        ]
+      },
+      "lig_rmsd_eq_last50_A": {
+        "n": 3,
+        "mean": 3.206,
+        "sd": 0.965,
+        "min": 2.58,
+        "max": 4.318,
+        "values": [
+          4.318,
+          2.721,
+          2.58
+        ]
+      },
+      "lig_com_drift_last50_A": {
+        "n": 3,
+        "mean": 2.279,
+        "sd": 0.077,
+        "min": 2.212,
+        "max": 2.363,
+        "values": [
+          2.212,
+          2.263,
+          2.363
+        ]
+      },
+      "d_R469_neg_last50_A": {
+        "n": 3,
+        "mean": 4.811,
+        "sd": 1.063,
+        "min": 3.583,
+        "max": 5.45,
+        "values": [
+          5.399,
+          3.583,
+          5.45
+        ]
+      },
+      "r469_sb_le35A_pct": {
+        "n": 3,
+        "mean": 23.0,
+        "sd": 18.682,
+        "min": 6.0,
+        "max": 43.0,
+        "values": [
+          6.0,
+          43.0,
+          20.0
+        ]
+      },
+      "pocket_waters_le4A": {
+        "n": 3,
+        "mean": 7.557,
+        "sd": 0.217,
+        "min": 7.36,
+        "max": 7.79,
+        "values": [
+          7.36,
+          7.52,
+          7.79
+        ]
+      },
+      "site_R344_waters_le5A": {
+        "n": 3,
+        "mean": 6.077,
+        "sd": 0.567,
+        "min": 5.65,
+        "max": 6.72,
+        "values": [
+          5.65,
+          6.72,
+          5.86
+        ]
+      },
+      "site_R207_waters_le5A": {
+        "n": 3,
+        "mean": 3.657,
+        "sd": 0.405,
+        "min": 3.2,
+        "max": 3.97,
+        "values": [
+          3.8,
+          3.2,
+          3.97
+        ]
+      }
+    },
+    "M344K__ERGOTHIONEINE_CRYO": {
+      "base_job_id": "M344K__ERGOTHIONEINE_CRYO",
+      "state_pdb": "9WTX",
+      "n_replicates": 3,
+      "seeds": [
+        42,
+        102,
+        103
+      ],
+      "total_ns": 30.0,
+      "all_cuda": true,
+      "all_am1bcc_if_holo": true,
+      "mean_speed_ns_day": 375.8,
+      "lig_rmsd_start_last50_A": {
+        "n": 3,
+        "mean": 2.929,
+        "sd": 0.202,
+        "min": 2.715,
+        "max": 3.117,
+        "values": [
+          3.117,
+          2.955,
+          2.715
+        ]
+      },
+      "lig_rmsd_eq_last50_A": {
+        "n": 3,
+        "mean": 2.531,
+        "sd": 0.96,
+        "min": 1.87,
+        "max": 3.632,
+        "values": [
+          1.87,
+          3.632,
+          2.09
+        ]
+      },
+      "lig_com_drift_last50_A": {
+        "n": 3,
+        "mean": 2.397,
+        "sd": 0.135,
+        "min": 2.242,
+        "max": 2.486,
+        "values": [
+          2.464,
+          2.486,
+          2.242
+        ]
+      },
+      "d_R469_neg_last50_A": {
+        "n": 3,
+        "mean": 2.993,
+        "sd": 0.268,
+        "min": 2.806,
+        "max": 3.3,
+        "values": [
+          2.806,
+          3.3,
+          2.874
+        ]
+      },
+      "r469_sb_le35A_pct": {
+        "n": 3,
+        "mean": 82.333,
+        "sd": 19.14,
+        "min": 62.0,
+        "max": 100.0,
+        "values": [
+          100.0,
+          62.0,
+          85.0
+        ]
+      },
+      "pocket_waters_le4A": {
+        "n": 3,
+        "mean": 8.633,
+        "sd": 2.216,
+        "min": 6.66,
+        "max": 11.03,
+        "values": [
+          6.66,
+          11.03,
+          8.21
+        ]
+      },
+      "site_R344_waters_le5A": {
+        "n": 3,
+        "mean": 11.45,
+        "sd": 1.747,
+        "min": 9.8,
+        "max": 13.28,
+        "values": [
+          11.27,
+          13.28,
+          9.8
+        ]
+      },
+      "site_R207_waters_le5A": {
+        "n": 3,
+        "mean": 1.877,
+        "sd": 0.882,
+        "min": 0.86,
+        "max": 2.43,
+        "values": [
+          0.86,
+          2.34,
+          2.43
+        ]
+      }
+    }
+  },
+  "mechanistic_reproducibility_checks": {
+    "wt_et_n3_rmsd_start_mean_sd": [
+      3.024,
+      1.254
+    ],
+    "wt_et_n3_com_drift_mean_sd": [
+      2.492,
+      1.386
+    ],
+    "wt_et_n3_r469_sb_pct_mean_sd": [
+      45.833,
+      42.771
+    ],
+    "r457s_9wty_n3_D165_457_pct_mean_sd": [
+      0.0,
+      0.0
+    ],
+    "r457s_9wty_n3_D165_457_dist_mean_sd": [
+      6.379,
+      0.387
+    ],
+    "r457s_9wty_delta_D165_457_vs_WT_n1_A": 3.591,
+    "r457s_9wty_n3_CA_169_457_mean_sd": [
+      11.993,
+      0.097
+    ],
+    "r457s_9wty_delta_CA_169_457_vs_WT_n1_A": 1.543,
+    "q207r_n3_r469_sb_pct_mean_sd": [
+      23.0,
+      18.682
+    ],
+    "q207r_n3_rmsd_start_mean_sd": [
+      4.579,
+      0.064
+    ],
+    "m344k_n3_R344_waters_mean_sd": [
+      11.45,
+      1.747
+    ],
+    "wt_et_n3_R344_waters_mean_sd": [
+      5.673,
+      1.042
+    ],
+    "m344k_over_wt_R344_water_fold": 2.02,
+    "pass_r457s_latch_le10pct": true,
+    "pass_r457s_gate_ge11_2A": true,
+    "pass_q207r_r469_le25pct": true,
+    "pass_m344k_waters_ge8_5": true
+  }
+}

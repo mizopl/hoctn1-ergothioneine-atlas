@@ -1,0 +1,153 @@
+{
+  "scoring_model": "AutoDock Vina v1.2.5 Vinardo + Formal-Charge Screened Coulomb (eps=20, lam=8 A, cut=12 A) + Anion Desolvation (+4.0*max(0,-q))",
+  "cryo_anchor": "PDB 9WTX chain B (LW8 ergothioneine), RMSD <= 2.0 A & PoseBusters PB-valid",
+  "posebusters_redock_checks": {
+    "mol_pred_loaded": true,
+    "mol_true_loaded": true,
+    "mol_cond_loaded": true,
+    "sanitization": true,
+    "inchi_convertible": true,
+    "all_atoms_connected": true,
+    "no_radicals": true,
+    "molecular_formula": true,
+    "molecular_bonds": true,
+    "double_bond_stereochemistry": true,
+    "tetrahedral_chirality": true,
+    "bond_lengths": true,
+    "bond_angles": true,
+    "internal_steric_clash": true,
+    "aromatic_ring_flatness": true,
+    "non-aromatic_ring_non-flatness": true,
+    "double_bond_flatness": true,
+    "internal_energy": true,
+    "protein-ligand_maximum_distance": true,
+    "minimum_distance_to_protein": true,
+    "minimum_distance_to_organic_cofactors": true,
+    "minimum_distance_to_inorganic_cofactors": true,
+    "minimum_distance_to_waters": true,
+    "volume_overlap_with_protein": true,
+    "volume_overlap_with_organic_cofactors": true,
+    "volume_overlap_with_inorganic_cofactors": true,
+    "volume_overlap_with_waters": true,
+    "rmsd_\u2264_2\u00e5": true
+  },
+  "controls": [
+    {
+      "control_id": "ergothioneine_zwit_redock",
+      "role": "positive_cryo_substrate",
+      "expected_net_charge": 0,
+      "actual_net_charge": 0,
+      "box_center": [
+        138.204,
+        130.927,
+        133.772
+      ],
+      "box_size_A": 16.0,
+      "top_mode_by_total": 6,
+      "vinardo_kcal_mol": -3.379,
+      "ecoul_kcal_mol": -1.606,
+      "total_score_kcal_mol": -4.985,
+      "heavy_rmsd_A": 0.532,
+      "posebusters_pb_valid": true,
+      "posebusters_rmsd_le_2A": true,
+      "min_dist_ARG469_A": 2.7
+    },
+    {
+      "control_id": "mebendazole_pos",
+      "role": "positive_drug_KD_2.48nM",
+      "expected_net_charge": 0,
+      "actual_net_charge": 0,
+      "box_center": [
+        138.204,
+        130.927,
+        133.772
+      ],
+      "box_size_A": 20.0,
+      "top_mode_by_total": 1,
+      "vinardo_kcal_mol": -6.716,
+      "vinardo_best_raw_kcal_mol": -6.716,
+      "ecoul_kcal_mol": 0.0,
+      "anion_desolv_penalty_kcal_mol": 0.0,
+      "total_score_kcal_mol": -6.716,
+      "min_dist_ARG469_A": 5.37
+    },
+    {
+      "control_id": "ergo_zwit_offsite",
+      "role": "negative_offsite_box",
+      "expected_net_charge": 0,
+      "actual_net_charge": 0,
+      "box_center": [
+        163.204,
+        130.927,
+        133.772
+      ],
+      "box_size_A": 16.0,
+      "top_mode_by_total": 1,
+      "vinardo_kcal_mol": -2.881,
+      "vinardo_best_raw_kcal_mol": -2.881,
+      "ecoul_kcal_mol": -0.309,
+      "anion_desolv_penalty_kcal_mol": 0.0,
+      "total_score_kcal_mol": -3.19,
+      "min_dist_ARG469_A": 14.96,
+      "heavy_rmsd_A": 21.303
+    },
+    {
+      "control_id": "ergo_cation_plus1",
+      "role": "negative_wrong_ionization",
+      "expected_net_charge": 1,
+      "actual_net_charge": 1,
+      "box_center": [
+        138.204,
+        130.927,
+        133.772
+      ],
+      "box_size_A": 16.0,
+      "top_mode_by_total": 1,
+      "vinardo_kcal_mol": -3.747,
+      "vinardo_best_raw_kcal_mol": -3.747,
+      "ecoul_kcal_mol": 0.468,
+      "anion_desolv_penalty_kcal_mol": 0.0,
+      "total_score_kcal_mol": -3.279,
+      "min_dist_ARG469_A": 5.72,
+      "heavy_rmsd_to_cryo_A": 8.675
+    },
+    {
+      "control_id": "decoy_penicillin_G",
+      "role": "negative_experimental_non_substrate",
+      "expected_net_charge": -1,
+      "actual_net_charge": -1,
+      "box_center": [
+        138.204,
+        130.927,
+        133.772
+      ],
+      "box_size_A": 20.0,
+      "top_mode_by_total": 11,
+      "vinardo_kcal_mol": -5.462,
+      "vinardo_best_raw_kcal_mol": -6.111,
+      "ecoul_kcal_mol": -2.916,
+      "anion_desolv_penalty_kcal_mol": 4.0,
+      "total_score_kcal_mol": -4.378,
+      "min_dist_ARG469_A": 2.84
+    },
+    {
+      "control_id": "decoy_dodecane_chain",
+      "role": "negative_hydrophobic_decoy",
+      "expected_net_charge": 0,
+      "actual_net_charge": 0,
+      "box_center": [
+        138.204,
+        130.927,
+        133.772
+      ],
+      "box_size_A": 20.0,
+      "top_mode_by_total": 1,
+      "vinardo_kcal_mol": -4.588,
+      "vinardo_best_raw_kcal_mol": -4.588,
+      "ecoul_kcal_mol": 0.0,
+      "anion_desolv_penalty_kcal_mol": 0.0,
+      "total_score_kcal_mol": -4.588,
+      "min_dist_ARG469_A": 4.28
+    }
+  ]
+}

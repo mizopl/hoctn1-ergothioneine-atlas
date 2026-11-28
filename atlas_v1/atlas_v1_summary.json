@@ -1,0 +1,1006 @@
+{
+  "campaign_id": "hoctn1-atlas",
+  "target": "hoctn1-ergothioneine",
+  "bet_id": "L-HE-001",
+  "built_utc": "2026-11-27T12:30:28Z",
+  "primary_anchors": {
+    "cryo_em_holo": "PDB 9WTX (hOCTN1-ergothioneine inward-open, 2026-09-23)",
+    "cryo_em_apo": "PDB 9WTY (apo hOCTN1 outward-open, 2026-09-23)",
+    "uniprot": "Q9H015 (SLC22A4, 551 aa, chr5:132294394-132344190 GRCh38)",
+    "primary_paper": "Nature Communications 2026 (DOI 10.1038/s41467-026-77727-2, PMID 42875455, PMCID PMC13669368)",
+    "clinical_trials_context": [
+      "NCT07451496 (PROMETHEUS Singapore healthy-ageing ET study)",
+      "NCT04257201"
+    ]
+  },
+  "bet_L_HE_001_acceptance_check": {
+    "module_a_ge10_unchar_high_impact_missense": true,
+    "module_a_observed": 327,
+    "module_b_ge5_prioritized_regulatory_splice": true,
+    "module_b_observed_above_ceiling_novel": 16,
+    "module_b_observed_mechanistic_confirmed_novel": 11,
+    "module_c_ge60_screened_and_ge10_pbvalid_le_neg7_5": true,
+    "module_c_observed_screened": 70,
+    "module_c_observed_pbvalid_le_neg7_5": 27,
+    "all_bet_criteria_passed": true
+  },
+  "module_a_pharmacogenetics": {
+    "counts": {
+      "gnomad_missense_rows_input": 727,
+      "gnomad_missense_parsed": 727,
+      "clinvar_missense_entries_input": 104,
+      "clinvar_only_missense_added": 14,
+      "total_unique_missense_records": 741,
+      "structurally_resolved_scored": 689,
+      "unresolved_flexible_loop_or_ctail": 52,
+      "calibration_anchors_found_in_cohort": 8,
+      "uncharacterized_scored": 681,
+      "uncharacterized_tier1_severe_ge3": 153,
+      "uncharacterized_tier2_high_ge148": 181,
+      "uncharacterized_high_impact_total_ge148": 334,
+      "uncharacterized_high_impact_core_excl_ctail_fringe": 327,
+      "uncharacterized_high_impact_ctail_fringe_flagged": 7,
+      "uncharacterized_high_impact_recurring_ac_ge5": 76,
+      "uncharacterized_high_impact_clinvar_vus": 45,
+      "uncharacterized_high_impact_clinvar_benign_discordant": 4
+    },
+    "ancestry_cumulative_af_excl_L503F": {
+      "nfe": 0.002154,
+      "afr": 0.002974,
+      "eas": 0.002867,
+      "sas": 0.022181,
+      "amr": 0.003754,
+      "fin": 0.015392,
+      "asj": 0.004165,
+      "mid": 0.004588,
+      "ami": 0.0
+    },
+    "direct_pocket_hits": [
+      {
+        "aa_change": "F357S",
+        "domain": "TM7",
+        "calibrated_two_state_score": 4.0623,
+        "d_ET_min_A": 4.301,
+        "ac_total": 1,
+        "af_global": 6.842032521548982e-07,
+        "clinvar_significance": "Not_in_ClinVar",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132334741:T>C&m=variant"
+      },
+      {
+        "aa_change": "S442P",
+        "domain": "TM10",
+        "calibrated_two_state_score": 4.0116,
+        "d_ET_min_A": 4.996,
+        "ac_total": 7,
+        "af_global": 4.78840057843879e-06,
+        "clinvar_significance": "Not_in_ClinVar",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132335880:T>C&m=variant"
+      },
+      {
+        "aa_change": "Q207R",
+        "domain": "TM4",
+        "calibrated_two_state_score": 3.2539,
+        "d_ET_min_A": 3.358,
+        "ac_total": 1,
+        "af_global": 6.5684896414918355e-06,
+        "clinvar_significance": "Not_in_ClinVar",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132313736:A>G&m=variant"
+      },
+      {
+        "aa_change": "N32S",
+        "domain": "TM1",
+        "calibrated_two_state_score": 2.4331,
+        "d_ET_min_A": 3.952,
+        "ac_total": 6,
+        "af_global": 3.7178314632641075e-06,
+        "clinvar_significance": "Uncertain significance",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132294711:A>G&m=variant"
+      },
+      {
+        "aa_change": "F357L",
+        "domain": "TM7",
+        "calibrated_two_state_score": 1.6565,
+        "d_ET_min_A": 4.301,
+        "ac_total": 18,
+        "af_global": 1.2315607980513971e-05,
+        "clinvar_significance": "Uncertain significance",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132334742:T>A&m=variant"
+      },
+      {
+        "aa_change": "G36R",
+        "domain": "TM1",
+        "calibrated_two_state_score": 1.4137,
+        "d_ET_min_A": 4.939,
+        "ac_total": 40,
+        "af_global": 2.7363711613843303e-05,
+        "clinvar_significance": "Not_in_ClinVar",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132294722:G>C&m=variant"
+      },
+      {
+        "aa_change": "G36D",
+        "domain": "TM1",
+        "calibrated_two_state_score": 1.241,
+        "d_ET_min_A": 4.939,
+        "ac_total": 15,
+        "af_global": 1.0261462053113327e-05,
+        "clinvar_significance": "Not_in_ClinVar",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132294723:G>A&m=variant"
+      },
+      {
+        "aa_change": "Y211C",
+        "domain": "TM4",
+        "calibrated_two_state_score": 1.093,
+        "d_ET_min_A": 3.401,
+        "ac_total": 11,
+        "af_global": 6.815264209206307e-06,
+        "clinvar_significance": "Not_in_ClinVar",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132313748:A>G&m=variant"
+      },
+      {
+        "aa_change": "I208F",
+        "domain": "TM4",
+        "calibrated_two_state_score": 0.6726,
+        "d_ET_min_A": 3.887,
+        "ac_total": 2,
+        "af_global": 1.3136461562713467e-05,
+        "clinvar_significance": "Not_in_ClinVar",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132313738:A>T&m=variant"
+      }
+    ],
+    "top10_population_enriched_high_impact": [
+      {
+        "aa_change": "T88P",
+        "domain": "ECD_loop1",
+        "calibrated_two_state_score": 2.5229,
+        "ac_total": 1290,
+        "af_global": 0.0008192473593561859,
+        "hom_total": 0,
+        "max_ancestry": "fin",
+        "max_ancestry_af": 0.013322380170012143,
+        "clinvar_significance": "Not_in_ClinVar",
+        "mechanism_class": "TwoState_HBond_Network"
+      },
+      {
+        "aa_change": "R227H",
+        "domain": "ICL2",
+        "calibrated_two_state_score": 3.9216,
+        "ac_total": 1211,
+        "af_global": 0.0007504762518575992,
+        "hom_total": 3,
+        "max_ancestry": "fin",
+        "max_ancestry_af": 0.0011251406425803225,
+        "clinvar_significance": "Uncertain significance",
+        "mechanism_class": "TwoState_SaltBridge_Latch"
+      },
+      {
+        "aa_change": "M487T",
+        "domain": "TM11",
+        "calibrated_two_state_score": 3.1011,
+        "ac_total": 1067,
+        "af_global": 0.0006610650644151216,
+        "hom_total": 12,
+        "max_ancestry": "sas",
+        "max_ancestry_af": 0.010847606499780412,
+        "clinvar_significance": "Benign",
+        "mechanism_class": "CTD_Allosteric_Rocker"
+      },
+      {
+        "aa_change": "M344K",
+        "domain": "TM7",
+        "calibrated_two_state_score": 5.8979,
+        "ac_total": 624,
+        "af_global": 0.0003881760577486535,
+        "hom_total": 9,
+        "max_ancestry": "sas",
+        "max_ancestry_af": 0.006592971891963167,
+        "clinvar_significance": "Benign",
+        "mechanism_class": "CTD_Allosteric_Rocker"
+      },
+      {
+        "aa_change": "T394I",
+        "domain": "TM8",
+        "calibrated_two_state_score": 2.2756,
+        "ac_total": 351,
+        "af_global": 0.00021751470548137057,
+        "hom_total": 0,
+        "max_ancestry": "nfe",
+        "max_ancestry_af": 0.00027634565925393454,
+        "clinvar_significance": "Uncertain significance",
+        "mechanism_class": "TM_Core_Packing_or_HelixBreaker"
+      },
+      {
+        "aa_change": "T464A",
+        "domain": "ICL5",
+        "calibrated_two_state_score": 3.6315,
+        "ac_total": 99,
+        "af_global": 6.133061413627291e-05,
+        "hom_total": 1,
+        "max_ancestry": "afr",
+        "max_ancestry_af": 0.000999333777481679,
+        "clinvar_significance": "Uncertain significance",
+        "mechanism_class": "TwoState_HBond_Network"
+      },
+      {
+        "aa_change": "F435C",
+        "domain": "ECL5",
+        "calibrated_two_state_score": 1.6928,
+        "ac_total": 83,
+        "af_global": 5.14245211943376e-05,
+        "hom_total": 0,
+        "max_ancestry": "fin",
+        "max_ancestry_af": 0.0007650989944413216,
+        "clinvar_significance": "Not_in_ClinVar",
+        "mechanism_class": "Peripheral_or_Low_Structural_Impact"
+      },
+      {
+        "aa_change": "M493T",
+        "domain": "ECL6",
+        "calibrated_two_state_score": 4.4954,
+        "ac_total": 61,
+        "af_global": 3.779640748244946e-05,
+        "hom_total": 0,
+        "max_ancestry": "nfe",
+        "max_ancestry_af": 4.83092606310037e-05,
+        "clinvar_significance": "Not_in_ClinVar",
+        "mechanism_class": "CTD_Allosteric_Rocker"
+      },
+      {
+        "aa_change": "G161R",
+        "domain": "TM2",
+        "calibrated_two_state_score": 1.9419,
+        "ac_total": 57,
+        "af_global": 3.535940665674949e-05,
+        "hom_total": 0,
+        "max_ancestry": "nfe",
+        "max_ancestry_af": 4.2436536160172464e-05,
+        "clinvar_significance": "Uncertain significance",
+        "mechanism_class": "TM_Core_Packing_or_HelixBreaker"
+      },
+      {
+        "aa_change": "A339T",
+        "domain": "Central_ICD_linker",
+        "calibrated_two_state_score": 3.3009,
+        "ac_total": 45,
+        "af_global": 2.7894417769116045e-05,
+        "hom_total": 1,
+        "max_ancestry": "sas",
+        "max_ancestry_af": 0.0004941471021017724,
+        "clinvar_significance": "Uncertain significance",
+        "mechanism_class": "CTD_Allosteric_Rocker"
+      }
+    ]
+  },
+  "module_b_regulatory_alphagenome": {
+    "counts": {
+      "gnomad_heldout_rare_noncoding_input": 34,
+      "clinvar_grch38_matched_noncoding_snvs": 26,
+      "total_unique_prospective_noncoding_scored_avi": 55,
+      "prioritized_above_neg_ceiling_all": 16,
+      "prioritized_above_neg_ceiling_strictly_novel": 16,
+      "tier1_high_conf_phred_ge15_all": 11,
+      "tier1_high_conf_phred_ge15_novel": 11,
+      "deep_dive_score_variant_executed": 12,
+      "mechanistic_confirmed_strictly_novel": 11
+    },
+    "locus_atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132244394-132394190&m=locus&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+    "part_b1_key_finemapping": [
+      {
+        "variant": "chr5:132293472:A>G",
+        "rsid": "rs162887",
+        "role": "SLC22A4 -922bp promoter fine-mapped eQTL (Stage0 Phred 13.50, Muscle p=7.4e-18)",
+        "gtex_muscle_nes": -0.2188,
+        "gtex_wb_nes": -0.0698,
+        "ag_slc22a4_muscle_raw": 0.07345,
+        "ag_slc22a4_wb_raw": -0.03623,
+        "ag_dnase_max": 0.36132,
+        "top_rna_gene": "SLC22A4",
+        "interpretation": "Predicted_Subtle_SLC22A4_Expression_Shift",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132293472:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132293472:A%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132293472:A%3EG:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132295009:132312160,chr5:132293472:A%3EG:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132293472:A%3EG:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132293472:A%3EG:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132321304:T>C",
+        "rsid": "rs270601",
+        "role": "SLC22A4 intron-3 enhancer fine-mapped eQTL (Stage0 Phred 11.55, Muscle p=1.2e-17)",
+        "gtex_muscle_nes": -0.2168,
+        "gtex_wb_nes": -0.0675,
+        "ag_slc22a4_muscle_raw": -0.0176,
+        "ag_slc22a4_wb_raw": -0.01683,
+        "ag_dnase_max": 1.22648,
+        "top_rna_gene": "SLC22A4",
+        "interpretation": "Local_Chromatin_or_TF_Perturbation (top_RNA_gene=None)",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132321304:T%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132321304:T%3EC&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132321304:T%3EC:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132313768:132322183,chr5:132321304:T%3EC:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132321304:T%3EC:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132321304:T%3EC:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132371403:A>G",
+        "rsid": "rs2631363",
+        "role": "SLC22A5 promoter GTEx lead (locus-specificity control, Stage0 Phred 13.80)",
+        "gtex_muscle_nes": 0.1716,
+        "gtex_wb_nes": 0.059,
+        "ag_slc22a4_muscle_raw": -0.00392,
+        "ag_slc22a4_wb_raw": 0.00523,
+        "ag_dnase_max": 1.10914,
+        "top_rna_gene": "SLC22A5",
+        "interpretation": "Local_Chromatin_or_TF_Perturbation (top_RNA_gene=SLC22A5)",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132371403:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132371403:A%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132371403:A%3EG:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132295009:132312160,chr5:132371403:A%3EG:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132371403:A%3EG:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132371403:A%3EG:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132304843:A>G",
+        "rsid": "rs6860806",
+        "role": "Top GTEx Whole_Blood lead eQTL (WB p=5.2e-7, Muscle p=2.7e-13)",
+        "gtex_muscle_nes": -0.1696,
+        "gtex_wb_nes": -0.0694,
+        "ag_slc22a4_muscle_raw": 0.00561,
+        "ag_slc22a4_wb_raw": 0.00336,
+        "ag_dnase_max": 0.14538,
+        "top_rna_gene": "CSF2",
+        "interpretation": "No_Significant_SLC22A4_Molecular_Effect (raw < 0.1)",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132304843:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132304843:A%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132304843:A%3EG:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132295009:132312160,chr5:132304843:A%3EG:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132304843:A%3EG:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132304843:A%3EG:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132323925:A>G",
+        "rsid": "rs273917",
+        "role": "GTEx gene-body eQTL (Muscle p=1.1e-17)",
+        "gtex_muscle_nes": -0.2177,
+        "gtex_wb_nes": -0.0684,
+        "ag_slc22a4_muscle_raw": -0.00501,
+        "ag_slc22a4_wb_raw": -0.00567,
+        "ag_dnase_max": 0.41293,
+        "top_rna_gene": "CSF2",
+        "interpretation": "No_Significant_SLC22A4_Molecular_Effect (raw < 0.1)",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132323925:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132323925:A%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132323925:A%3EG:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132322355:132327276,chr5:132323925:A%3EG:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132323925:A%3EG:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132323925:A%3EG:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132340627:C>T",
+        "rsid": "rs1050152",
+        "role": "L503F coding SNP (tests whether L503F GTEx eQTL is LD passenger vs direct cis)",
+        "gtex_muscle_nes": -0.1303,
+        "gtex_wb_nes": -0.0603,
+        "ag_slc22a4_muscle_raw": 0.01279,
+        "ag_slc22a4_wb_raw": 0.00909,
+        "ag_dnase_max": 0.41319,
+        "top_rna_gene": "CSF2",
+        "interpretation": "No_Significant_SLC22A4_Molecular_Effect (raw < 0.1)",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132340627:C%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132340627:C%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132340627:C%3ET:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132336000:132343759,chr5:132340627:C%3ET:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132340627:C%3ET:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132340627:C%3ET:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132301616:C>T",
+        "rsid": "rs3792876",
+        "role": "ClinVar RA risk factor (intron 1 RUNX1 motif, static non-eQTL)",
+        "gtex_muscle_nes": null,
+        "gtex_wb_nes": null,
+        "ag_slc22a4_muscle_raw": 0.00278,
+        "ag_slc22a4_wb_raw": 0.00347,
+        "ag_dnase_max": 0.19594,
+        "top_rna_gene": "ENSG00000224015",
+        "interpretation": "No_Significant_SLC22A4_Molecular_Effect (raw < 0.1)",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132301616:C%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132301616:C%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132301616:C%3ET:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132295009:132312160,chr5:132301616:C%3ET:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132301616:C%3ET:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132301616:C%3ET:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132315872:G>A",
+        "rsid": "rs3828673",
+        "role": "Deep-intronic MAF>=1% non-eQTL negative (Phred 10.4728)",
+        "gtex_muscle_nes": null,
+        "gtex_wb_nes": null,
+        "ag_slc22a4_muscle_raw": -0.00525,
+        "ag_slc22a4_wb_raw": -0.01575,
+        "ag_dnase_max": 0.11902,
+        "top_rna_gene": "SLC22A4",
+        "interpretation": "No_Significant_SLC22A4_Molecular_Effect (raw < 0.1)",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132315872:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": null
+      },
+      {
+        "variant": "chr5:132306033:A>G",
+        "rsid": "rs78721012",
+        "role": "Deep-intronic MAF>=1% non-eQTL negative (Phred 5.5827)",
+        "gtex_muscle_nes": null,
+        "gtex_wb_nes": null,
+        "ag_slc22a4_muscle_raw": 0.00424,
+        "ag_slc22a4_wb_raw": 0.00123,
+        "ag_dnase_max": 0.22653,
+        "top_rna_gene": "MIR6830",
+        "interpretation": "No_Significant_SLC22A4_Molecular_Effect (raw < 0.1)",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132306033:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": null
+      },
+      {
+        "variant": "chr5:132311069:A>G",
+        "rsid": "rs3805669",
+        "role": "Deep-intronic MAF>=1% non-eQTL negative (Phred 1.7859)",
+        "gtex_muscle_nes": null,
+        "gtex_wb_nes": null,
+        "ag_slc22a4_muscle_raw": 0.00314,
+        "ag_slc22a4_wb_raw": 0.00136,
+        "ag_dnase_max": 0.19862,
+        "top_rna_gene": "ENSG00000272203",
+        "interpretation": "No_Significant_SLC22A4_Molecular_Effect (raw < 0.1)",
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132311069:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": null
+      }
+    ],
+    "top12_prospective_noncoding_hits": [
+      {
+        "variant": "chr5:132295010:G>A",
+        "rsid": "rs1304248566",
+        "hgvsc": "c.393+1G>A",
+        "ac_total": 5,
+        "af_global": 3.4e-06,
+        "avi_phred": 33.3615,
+        "fi_SPLICING": 0.82728,
+        "clinvar_significance": "Uncertain significance",
+        "api_interpretation": "Predicted_SLC22A4_Splicing_Disruption",
+        "api_slc22a4_rna_signed_raw": -1.33977,
+        "api_slc22a4_splice_usage_max": 0.71038,
+        "api_slc22a4_splice_junctions_max": 5.04297,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132295010:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132295010:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132295010:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132295009:132312160,chr5:132295010:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132295010:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132295010:G%3EA:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132295009:G>A",
+        "rsid": "rs751992452",
+        "hgvsc": "c.393G>A",
+        "ac_total": 13,
+        "af_global": 8.1e-06,
+        "avi_phred": 30.8962,
+        "fi_SPLICING": 0.6641,
+        "clinvar_significance": "Not_in_ClinVar",
+        "api_interpretation": "Predicted_SLC22A4_Splicing_Disruption",
+        "api_slc22a4_rna_signed_raw": -1.14885,
+        "api_slc22a4_splice_usage_max": 0.70325,
+        "api_slc22a4_splice_junctions_max": 4.03516,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132295009:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132295009:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132295009:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132295009:132312160,chr5:132295009:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132295009:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132295009:G%3EA:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132331852:T>C",
+        "rsid": null,
+        "hgvsc": "c.1046+2T>C",
+        "ac_total": 0,
+        "af_global": 0.0,
+        "avi_phred": 26.4217,
+        "fi_SPLICING": 0.75097,
+        "clinvar_significance": "Unknown",
+        "api_interpretation": "Predicted_SLC22A4_Splicing_Disruption",
+        "api_slc22a4_rna_signed_raw": -0.20641,
+        "api_slc22a4_splice_usage_max": 0.6167,
+        "api_slc22a4_splice_junctions_max": 5.19141,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132331852:T%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132331852:T%3EC&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132331852:T%3EC:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132331850:132334717,chr5:132331852:T%3EC:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132331852:T%3EC:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132331852:T%3EC:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132331855:G>A",
+        "rsid": "rs2304081",
+        "hgvsc": "c.1046+5G>A",
+        "ac_total": 120622,
+        "af_global": 0.0771504,
+        "avi_phred": 24.6551,
+        "fi_SPLICING": 0.34738,
+        "clinvar_significance": "Benign",
+        "api_interpretation": "Predicted_SLC22A4_Splicing_Disruption",
+        "api_slc22a4_rna_signed_raw": -0.20343,
+        "api_slc22a4_splice_usage_max": 0.2168,
+        "api_slc22a4_splice_junctions_max": 2.66602,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132331855:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132331855:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132331855:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132331850:132334717,chr5:132331855:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132331855:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132331855:G%3EA:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132322362:G>A",
+        "rsid": "rs769626414",
+        "hgvsc": "c.824+7G>A",
+        "ac_total": 48,
+        "af_global": 2.98e-05,
+        "avi_phred": 23.0868,
+        "fi_SPLICING": 0.15434,
+        "clinvar_significance": "Likely benign",
+        "api_interpretation": "Predicted_SLC22A4_Splicing_Disruption",
+        "api_slc22a4_rna_signed_raw": 0.10909,
+        "api_slc22a4_splice_usage_max": 0.15625,
+        "api_slc22a4_splice_junctions_max": 1.46582,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132322362:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132322362:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132322362:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132322355:132327276,chr5:132322362:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132322362:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132322362:G%3EA:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132340554:G>A",
+        "rsid": "rs367641793",
+        "hgvsc": "c.1445-11G>A",
+        "ac_total": 60,
+        "af_global": 3.72e-05,
+        "avi_phred": 22.5248,
+        "fi_SPLICING": 0.96215,
+        "clinvar_significance": "Uncertain significance",
+        "api_interpretation": "Predicted_SLC22A4_Splicing_Disruption",
+        "api_slc22a4_rna_signed_raw": -0.0476,
+        "api_slc22a4_splice_usage_max": 0.77732,
+        "api_slc22a4_splice_junctions_max": 7.71875,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132340554:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132340554:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132340554:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132336000:132340564,chr5:132340554:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132340554:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132340554:G%3EA:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132322170:C>T",
+        "rsid": "rs143716952",
+        "hgvsc": "c.653-14C>T",
+        "ac_total": 68,
+        "af_global": 4.22e-05,
+        "avi_phred": 19.9275,
+        "fi_SPLICING": 0.10077,
+        "clinvar_significance": "Likely benign",
+        "api_interpretation": "Predicted_SLC22A4_Splicing_Disruption",
+        "api_slc22a4_rna_signed_raw": 0.03819,
+        "api_slc22a4_splice_usage_max": 0.09766,
+        "api_slc22a4_splice_junctions_max": 0.72119,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132322170:C%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132322170:C%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132322170:C%3ET:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132313768:132322183,chr5:132322170:C%3ET:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132322170:C%3ET:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132322170:C%3ET:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132331753:C>T",
+        "rsid": "rs758387534",
+        "hgvsc": "c.952-3C>T",
+        "ac_total": 31,
+        "af_global": 1.93e-05,
+        "avi_phred": 19.2144,
+        "fi_SPLICING": 0.01866,
+        "clinvar_significance": "Not_in_ClinVar",
+        "api_interpretation": "No_Significant_SLC22A4_Molecular_Effect (raw < 0.1)",
+        "api_slc22a4_rna_signed_raw": -0.03363,
+        "api_slc22a4_splice_usage_max": 0.01758,
+        "api_slc22a4_splice_junctions_max": 0.10968,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132331753:C%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132331753:C%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132331753:C%3ET:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132327403:132331755,chr5:132331753:C%3ET:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132331753:C%3ET:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132331753:C%3ET:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132322178:G>C",
+        "rsid": "rs1351328018",
+        "hgvsc": "c.653-6G>C",
+        "ac_total": 4,
+        "af_global": 2.5e-06,
+        "avi_phred": 18.0857,
+        "fi_SPLICING": 0.15615,
+        "clinvar_significance": "Not_in_ClinVar",
+        "api_interpretation": "Predicted_SLC22A4_Splicing_Disruption",
+        "api_slc22a4_rna_signed_raw": 0.0597,
+        "api_slc22a4_splice_usage_max": 0.17383,
+        "api_slc22a4_splice_junctions_max": 1.06934,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132322178:G%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132322178:G%3EC&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132322178:G%3EC:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132313768:132322183,chr5:132322178:G%3EC:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132322178:G%3EC:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132322178:G%3EC:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132294561:T>A",
+        "rsid": null,
+        "hgvsc": "c.-56T>A",
+        "ac_total": 25,
+        "af_global": 1.71e-05,
+        "avi_phred": 16.458,
+        "fi_SPLICING": 0.44991,
+        "clinvar_significance": "Not_in_ClinVar",
+        "api_interpretation": "Predicted_SLC22A4_Splicing_Disruption",
+        "api_slc22a4_rna_signed_raw": -0.15565,
+        "api_slc22a4_splice_usage_max": 0.07422,
+        "api_slc22a4_splice_junctions_max": 0.61035,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132294561:T%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132294561:T%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132294561:T%3EA:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132295009:132312160,chr5:132294561:T%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132294561:T%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132294561:T%3EA:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132312146:T>G",
+        "rsid": "rs1191983812",
+        "hgvsc": "c.394-15T>G",
+        "ac_total": 1,
+        "af_global": 7e-07,
+        "avi_phred": 15.946,
+        "fi_SPLICING": 0.18687,
+        "clinvar_significance": "Unknown",
+        "api_interpretation": "Predicted_SLC22A4_Splicing_Disruption",
+        "api_slc22a4_rna_signed_raw": -0.17799,
+        "api_slc22a4_splice_usage_max": 0.16211,
+        "api_slc22a4_splice_junctions_max": 1.16602,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132312146:T%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132312146:T%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132312146:T%3EG:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132295009:132312160,chr5:132312146:T%3EG:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132312146:T%3EG:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132312146:T%3EG:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      },
+      {
+        "variant": "chr5:132340562:C>T",
+        "rsid": "rs1193993561",
+        "hgvsc": "c.1445-3C>T",
+        "ac_total": 3,
+        "af_global": 2.1e-06,
+        "avi_phred": 14.0968,
+        "fi_SPLICING": 0.04604,
+        "clinvar_significance": "Uncertain significance",
+        "api_interpretation": "Predicted_SLC22A4_Splicing_Disruption",
+        "api_slc22a4_rna_signed_raw": -0.04115,
+        "api_slc22a4_splice_usage_max": 0.0332,
+        "api_slc22a4_splice_junctions_max": 0.36987,
+        "atlas_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132340562:C%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562",
+        "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132340562:C%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132340562:C%3ET:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132336000:132340564,chr5:132340562:C%3ET:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132340562:C%3ET:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132340562:C%3ET:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190"
+      }
+    ]
+  },
+  "module_c_drug_competition": {
+    "counts": {
+      "panel_input_compounds": 70,
+      "successfully_docked_rescored": 70,
+      "failed_docking": 0,
+      "overlap_with_track3_calibration": 0,
+      "score_le_neg7_5_total": 30,
+      "pb_valid_candidates_le_neg7_5": 27,
+      "posebusters_checked_total": 49,
+      "external_anion_controls_rejected_gt_neg4_5": 3,
+      "external_anion_controls_total": 4
+    },
+    "class_distribution_pb_valid_le_neg7_5": {
+      "Antihistamine_GI": 5,
+      "CNS_Neuro": 8,
+      "Antiinfective_IBD_Onc": 4,
+      "Antidiabetic": 3,
+      "Dietary_ET_Metabolite": 4,
+      "Cardiovascular": 3
+    },
+    "top15_pb_valid_candidates": [
+      {
+        "compound_id": "FEXOFENADINE",
+        "therapeutic_class": "Antihistamine_GI",
+        "calibrated_score_kcal_mol": -12.362,
+        "vinardo_at_best_kcal_mol": -8.55,
+        "ecoul_kcal_mol": -2.369,
+        "ecatpi_kcal_mol": -1.444,
+        "born_hydration_penalty_kcal_mol": 0.0,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 2.71,
+        "catpi_rings_le55A": [
+          "PHE441"
+        ]
+      },
+      {
+        "compound_id": "FLUOXETINE",
+        "therapeutic_class": "CNS_Neuro",
+        "calibrated_score_kcal_mol": -11.58,
+        "vinardo_at_best_kcal_mol": -7.364,
+        "ecoul_kcal_mol": -1.372,
+        "ecatpi_kcal_mol": -3.495,
+        "born_hydration_penalty_kcal_mol": 0.65,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 4.55,
+        "catpi_rings_le55A": [
+          "TYR356",
+          "TYR385"
+        ]
+      },
+      {
+        "compound_id": "CETIRIZINE",
+        "therapeutic_class": "Antihistamine_GI",
+        "calibrated_score_kcal_mol": -10.352,
+        "vinardo_at_best_kcal_mol": -6.491,
+        "ecoul_kcal_mol": -2.514,
+        "ecatpi_kcal_mol": -1.346,
+        "born_hydration_penalty_kcal_mol": 0.0,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 2.78,
+        "catpi_rings_le55A": [
+          "PHE441"
+        ]
+      },
+      {
+        "compound_id": "DULOXETINE",
+        "therapeutic_class": "CNS_Neuro",
+        "calibrated_score_kcal_mol": -9.937,
+        "vinardo_at_best_kcal_mol": -5.96,
+        "ecoul_kcal_mol": -1.047,
+        "ecatpi_kcal_mol": -3.579,
+        "born_hydration_penalty_kcal_mol": 0.65,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 3.93,
+        "catpi_rings_le55A": [
+          "TYR356",
+          "TYR385"
+        ]
+      },
+      {
+        "compound_id": "DIPHENHYDRAMINE",
+        "therapeutic_class": "Antihistamine_GI",
+        "calibrated_score_kcal_mol": -9.867,
+        "vinardo_at_best_kcal_mol": -6.216,
+        "ecoul_kcal_mol": -0.467,
+        "ecatpi_kcal_mol": -3.184,
+        "born_hydration_penalty_kcal_mol": 0.0,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 3.57,
+        "catpi_rings_le55A": [
+          "PHE441",
+          "TYR356",
+          "TYR385"
+        ]
+      },
+      {
+        "compound_id": "CIPROFLOXACIN",
+        "therapeutic_class": "Antiinfective_IBD_Onc",
+        "calibrated_score_kcal_mol": -9.798,
+        "vinardo_at_best_kcal_mol": -6.455,
+        "ecoul_kcal_mol": -3.434,
+        "ecatpi_kcal_mol": -0.559,
+        "born_hydration_penalty_kcal_mol": 0.65,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 2.8,
+        "catpi_rings_le55A": []
+      },
+      {
+        "compound_id": "CHLORPHENIRAMINE",
+        "therapeutic_class": "Antihistamine_GI",
+        "calibrated_score_kcal_mol": -9.672,
+        "vinardo_at_best_kcal_mol": -5.861,
+        "ecoul_kcal_mol": -0.247,
+        "ecatpi_kcal_mol": -3.564,
+        "born_hydration_penalty_kcal_mol": 0.0,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 4.16,
+        "catpi_rings_le55A": [
+          "PHE441",
+          "TYR356",
+          "TYR385"
+        ]
+      },
+      {
+        "compound_id": "DONEPEZIL",
+        "therapeutic_class": "CNS_Neuro",
+        "calibrated_score_kcal_mol": -9.549,
+        "vinardo_at_best_kcal_mol": -7.286,
+        "ecoul_kcal_mol": 0.639,
+        "ecatpi_kcal_mol": -2.902,
+        "born_hydration_penalty_kcal_mol": 0.0,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 3.58,
+        "catpi_rings_le55A": [
+          "PHE239",
+          "TYR211"
+        ]
+      },
+      {
+        "compound_id": "SITAGLIPTIN",
+        "therapeutic_class": "Antidiabetic",
+        "calibrated_score_kcal_mol": -9.149,
+        "vinardo_at_best_kcal_mol": -6.792,
+        "ecoul_kcal_mol": -0.355,
+        "ecatpi_kcal_mol": -3.302,
+        "born_hydration_penalty_kcal_mol": 1.3,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 5.34,
+        "catpi_rings_le55A": [
+          "PHE441",
+          "TYR385"
+        ]
+      },
+      {
+        "compound_id": "CITALOPRAM",
+        "therapeutic_class": "CNS_Neuro",
+        "calibrated_score_kcal_mol": -9.12,
+        "vinardo_at_best_kcal_mol": -6.963,
+        "ecoul_kcal_mol": 0.946,
+        "ecatpi_kcal_mol": -3.102,
+        "born_hydration_penalty_kcal_mol": 0.0,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 4.52,
+        "catpi_rings_le55A": [
+          "PHE215",
+          "TYR211"
+        ]
+      },
+      {
+        "compound_id": "CODEINE",
+        "therapeutic_class": "CNS_Neuro",
+        "calibrated_score_kcal_mol": -9.12,
+        "vinardo_at_best_kcal_mol": -6.17,
+        "ecoul_kcal_mol": -0.264,
+        "ecatpi_kcal_mol": -2.685,
+        "born_hydration_penalty_kcal_mol": 0.0,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 2.7,
+        "catpi_rings_le55A": [
+          "PHE239",
+          "TYR356"
+        ]
+      },
+      {
+        "compound_id": "TRIGONELLINE",
+        "therapeutic_class": "Dietary_ET_Metabolite",
+        "calibrated_score_kcal_mol": -9.104,
+        "vinardo_at_best_kcal_mol": -3.934,
+        "ecoul_kcal_mol": -1.591,
+        "ecatpi_kcal_mol": -3.579,
+        "born_hydration_penalty_kcal_mol": 0.0,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 2.72,
+        "catpi_rings_le55A": [
+          "PHE239",
+          "TYR211"
+        ]
+      },
+      {
+        "compound_id": "HOMARINE",
+        "therapeutic_class": "Dietary_ET_Metabolite",
+        "calibrated_score_kcal_mol": -8.833,
+        "vinardo_at_best_kcal_mol": -4.015,
+        "ecoul_kcal_mol": -1.361,
+        "ecatpi_kcal_mol": -3.457,
+        "born_hydration_penalty_kcal_mol": 0.0,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 2.8,
+        "catpi_rings_le55A": [
+          "PHE239",
+          "TYR211"
+        ]
+      },
+      {
+        "compound_id": "ECTOINE",
+        "therapeutic_class": "Dietary_ET_Metabolite",
+        "calibrated_score_kcal_mol": -8.687,
+        "vinardo_at_best_kcal_mol": -3.506,
+        "ecoul_kcal_mol": -1.581,
+        "ecatpi_kcal_mol": -3.6,
+        "born_hydration_penalty_kcal_mol": 0.0,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 2.83,
+        "catpi_rings_le55A": [
+          "PHE239",
+          "TYR211"
+        ]
+      },
+      {
+        "compound_id": "IMATINIB",
+        "therapeutic_class": "Antiinfective_IBD_Onc",
+        "calibrated_score_kcal_mol": -8.626,
+        "vinardo_at_best_kcal_mol": -7.106,
+        "ecoul_kcal_mol": 0.806,
+        "ecatpi_kcal_mol": -2.326,
+        "born_hydration_penalty_kcal_mol": 0.0,
+        "posebusters_pass_count": 22,
+        "posebusters_total_checks": 22,
+        "d_R469_min_A": 3.84,
+        "catpi_rings_le55A": [
+          "PHE150",
+          "PHE357"
+        ]
+      }
+    ],
+    "top8_dietary_metabolites": [
+      {
+        "compound_id": "TRIGONELLINE",
+        "calibrated_score_kcal_mol": -9.104,
+        "vinardo_at_best_kcal_mol": -3.934,
+        "ecoul_kcal_mol": -1.591,
+        "ecatpi_kcal_mol": -3.579,
+        "d_R469_min_A": 2.72,
+        "posebusters_pb_valid": true
+      },
+      {
+        "compound_id": "HOMARINE",
+        "calibrated_score_kcal_mol": -8.833,
+        "vinardo_at_best_kcal_mol": -4.015,
+        "ecoul_kcal_mol": -1.361,
+        "ecatpi_kcal_mol": -3.457,
+        "d_R469_min_A": 2.8,
+        "posebusters_pb_valid": true
+      },
+      {
+        "compound_id": "ECTOINE",
+        "calibrated_score_kcal_mol": -8.687,
+        "vinardo_at_best_kcal_mol": -3.506,
+        "ecoul_kcal_mol": -1.581,
+        "ecatpi_kcal_mol": -3.6,
+        "d_R469_min_A": 2.83,
+        "posebusters_pb_valid": true
+      },
+      {
+        "compound_id": "CREATINE",
+        "calibrated_score_kcal_mol": -7.687,
+        "vinardo_at_best_kcal_mol": -3.314,
+        "ecoul_kcal_mol": -1.313,
+        "ecatpi_kcal_mol": -3.71,
+        "d_R469_min_A": 6.92,
+        "posebusters_pb_valid": true
+      },
+      {
+        "compound_id": "CARNOSINE",
+        "calibrated_score_kcal_mol": -7.424,
+        "vinardo_at_best_kcal_mol": -4.159,
+        "ecoul_kcal_mol": -1.495,
+        "ecatpi_kcal_mol": -3.07,
+        "d_R469_min_A": 2.72,
+        "posebusters_pb_valid": true
+      },
+      {
+        "compound_id": "STACHYDRINE",
+        "calibrated_score_kcal_mol": -7.409,
+        "vinardo_at_best_kcal_mol": -2.828,
+        "ecoul_kcal_mol": -1.946,
+        "ecatpi_kcal_mol": -2.635,
+        "d_R469_min_A": 2.87,
+        "posebusters_pb_valid": true
+      },
+      {
+        "compound_id": "S_METHYL_ERGOTHIONEINE",
+        "calibrated_score_kcal_mol": -6.943,
+        "vinardo_at_best_kcal_mol": -3.4,
+        "ecoul_kcal_mol": -0.647,
+        "ecatpi_kcal_mol": -2.896,
+        "d_R469_min_A": 3.08,
+        "posebusters_pb_valid": true
+      },
+      {
+        "compound_id": "HERCYNINE",
+        "calibrated_score_kcal_mol": -6.85,
+        "vinardo_at_best_kcal_mol": -3.013,
+        "ecoul_kcal_mol": -1.559,
+        "ecatpi_kcal_mol": -2.279,
+        "d_R469_min_A": 2.96,
+        "posebusters_pb_valid": true
+      }
+    ],
+    "external_anion_controls": [
+      {
+        "compound_id": "LOSARTAN",
+        "calibrated_score_kcal_mol": -5.801,
+        "vinardo_at_best_kcal_mol": -8.164,
+        "born_hydration_penalty_kcal_mol": 4.0
+      },
+      {
+        "compound_id": "ATORVASTATIN",
+        "calibrated_score_kcal_mol": -3.627,
+        "vinardo_at_best_kcal_mol": -4.801,
+        "born_hydration_penalty_kcal_mol": 4.0
+      },
+      {
+        "compound_id": "FUROSEMIDE",
+        "calibrated_score_kcal_mol": -3.418,
+        "vinardo_at_best_kcal_mol": -4.955,
+        "born_hydration_penalty_kcal_mol": 4.0
+      },
+      {
+        "compound_id": "METHOTREXATE",
+        "calibrated_score_kcal_mol": -0.877,
+        "vinardo_at_best_kcal_mol": -6.26,
+        "born_hydration_penalty_kcal_mol": 8.0
+      }
+    ]
+  },
+  "integrated_hypotheses_prometheus_stratification": [
+    "Ancestry-complementary hypomorphic SLC22A4 architecture: European cohorts are dominated by coding TM12 rocker variant L503F (rs1050152, NFE ~42%, EAS ~0.1%, 11.8% ET uptake), whereas East Asian populations carry high-frequency intron-6 +5 splice donor variant rs2304081 (c.1046+5G>A, EAS AF=28.93%, ClinVar Benign, AlphaGenome AVI Phred=24.66, SplJ=2.67, SLC22A4 RNA=-0.203), South Asian populations carry ClinVar-Benign-labeled TM7/TM11 core variants M487T (SAS AF=1.08%, score 3.10) & M344K (SAS AF=0.66%, score 5.90), and Finnish populations carry ECD T88P (FIN AF=1.33%, score 2.52).",
+    "ClinVar VUS mechanistic triage across both coding and non-coding axes: structural two-state modeling prioritizes 45 coding ClinVar VUS (including direct-pocket N32S/F357L, D165-partner R457S, ICL2 R227H [AC=1211], and L503-neighbor I502T), while AlphaGenome prioritizes splicing ClinVar VUS c.393+1G>A (RNA=-1.34, Phred=33.36) and cryptic-acceptor-activating c.1445-11G>A (SplJ=7.72, Phred=22.52) alongside unannotated synonymous exon-1 donor c.393G>A (RNA=-1.15, Phred=30.90).",
+    "Older-adult polypharmacy competitive-inhibition hypotheses (Module C): PB-valid <= -7.5 kcal/mol cationic/benzimidazole drugs should be paired with SLC22A4 genotype stratification in pharmacokinetic/uptake assays (gene x drug interaction hypotheses, strictly non-clinical)."
+  ],
+  "artifact_sha256_12": {
+    "pharmacogenetics_gnomad_clinvar.json": "06012d45eae7",
+    "regulatory_alphagenome_atlas.json": "bc9cf430fc58",
+    "drug_competition_screen.json": "bbc556204400"
+  },
+  "scope_and_limitations": [
+    "51/551 residues (central ICD loop 315-334 and C-terminal tail 521-551) are unresolved in cryo-EM 9WTX and are explicitly left Unscored rather than imputed.",
+    "7 high-scoring variants at residues 515-520 (C-terminal cryo-EM boundary fringe where 9WTX terminates at 520 vs 9WTY at 523) show 19-21 A terminal-fraying displacement and are explicitly flagged is_ctail_boundary_fringe=True and excluded from core Top-25/population-burden rankings.",
+    "Track 2 calibration achieved AUROC=0.9714 for binary impaired-vs-preserved separation, but continuous uptake rank correlation is moderate (Spearman rho=0.390, p=0.122); scores prioritize experimental mutagenesis candidates rather than predicting exact % Km/Vmax.",
+    "Model captures static two-state (9WTY outward-open <-> 9WTX inward-open) structural contacts and steric/charge disruptions; it does not directly measure ER folding/trafficking efficiency, glycosylation, or Na+ co-transport kinetics.",
+    "AlphaGenome predicts DNA-to-RNA/chromatin/splicing molecular effects from static reference biosamples; it does not model post-transcriptional miRNA stability, RNA secondary structure, protein folding, or inflammatory stimulus-dependent TF activation (e.g., inducible RUNX1/NF-kB states).",
+    "High quantile_score (>0.99) with |raw_score| < 0.1 is explicitly classified as No Significant Molecular Effect (variance-stabilization artifact) per AlphaGenome interpretation guidelines.",
+    "All findings are predicted molecular/regulatory hypotheses for experimental reporter/minigene or eQTL colocalization testing, not clinical diagnostic classifications.",
+    "Docking is performed on a single rigid inward-open cryo-EM conformation (PDB 9WTX); large/flexible drugs or ligands binding preferentially to the outward-open conformation (PDB 9WTY) may incur induced-fit shifts not captured by rigid docking.",
+    "Calibrated score units are pseudo-free-energy rankings calibrated for active-vs-inactive enrichment (Stage-0 AUROC=0.9052), NOT exact experimental Ki/IC50 values, and do not incorporate unbound plasma concentration (Cmax,u) or renal/intestinal lumen drug exposure.",
+    "All predicted drug-ergothioneine competitive inhibition candidates are mechanistic hypotheses for in vitro HEK293-hOCTN1 [14C]/[3H]-ET or LC-MS uptake IC50 assays \u2014 NEVER clinical prescribing or supplement-avoidance recommendations.",
+    "STRICT RESEARCH-USE NOTICE: All Atlas v1 outputs are falsifiable computational/biophysical hypotheses for experimental uptake, minigene splicing, and pharmacogenetic cohort stratification studies \u2014 NEVER medical, diagnostic, prescribing, or supplement-dosing advice."
+  ]
+}

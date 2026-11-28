@@ -1,0 +1,416 @@
+{
+  "campaign": "hoctn1_ergothioneine_atlas",
+  "bet_id": "L-HE-002",
+  "cryo_anchor_centroid_A": [
+    138.204,
+    130.927,
+    133.772
+  ],
+  "receptors": {
+    "WT": {
+      "variant_id": "WT",
+      "mutation": "WT",
+      "pdb_file": "receptors/WT_9wtx_split.pdb",
+      "num_chains": 2,
+      "num_residues": 500,
+      "num_atoms": 7982,
+      "net_charge_e": -3.0,
+      "max_covalent_bond_A": 2.03,
+      "state_pdb": "9WTX",
+      "mut_resnum": null,
+      "description": "Cryo-EM wild-type hOCTN1 inward-open (PDB 9WTX)"
+    },
+    "I306T": {
+      "variant_id": "I306T",
+      "mutation": "ILE-306-THR",
+      "pdb_file": "receptors/I306T_9wtx_split.pdb",
+      "num_chains": 2,
+      "num_residues": 500,
+      "num_atoms": 7977,
+      "net_charge_e": -3.0,
+      "max_covalent_bond_A": 2.03,
+      "state_pdb": "9WTX",
+      "mut_resnum": 306,
+      "description": "Experimental preserved neutral control (96% WT ET uptake, Stage 0)"
+    },
+    "L503F": {
+      "variant_id": "L503F",
+      "mutation": "LEU-503-PHE",
+      "pdb_file": "receptors/L503F_9wtx_split.pdb",
+      "num_chains": 2,
+      "num_residues": 500,
+      "num_atoms": 7983,
+      "net_charge_e": -3.0,
+      "max_covalent_bond_A": 2.03,
+      "state_pdb": "9WTX",
+      "mut_resnum": 503,
+      "description": "Experimental impaired calibration anchor (rs1050152, 11.8% WT ET uptake)"
+    },
+    "Q207R": {
+      "variant_id": "Q207R",
+      "mutation": "GLN-207-ARG",
+      "pdb_file": "receptors/Q207R_9wtx_split.pdb",
+      "num_chains": 2,
+      "num_residues": 500,
+      "num_atoms": 7989,
+      "net_charge_e": -2.0,
+      "max_covalent_bond_A": 2.03,
+      "state_pdb": "9WTX",
+      "mut_resnum": 207,
+      "description": "Uncharacterized direct ET pocket hit (d_ET=3.36A, score=3.25)"
+    },
+    "M344K": {
+      "variant_id": "M344K",
+      "mutation": "MET-344-LYS",
+      "pdb_file": "receptors/M344K_9wtx_split.pdb",
+      "num_chains": 2,
+      "num_residues": 500,
+      "num_atoms": 7987,
+      "net_charge_e": -2.0,
+      "max_covalent_bond_A": 2.03,
+      "state_pdb": "9WTX",
+      "mut_resnum": 344,
+      "description": "Uncharacterized SAS-enriched (AF 0.66%, 9 hom) ClinVar-Benign discordant TM7 core (score=5.90)"
+    },
+    "WT_9WTY": {
+      "variant_id": "WT_9WTY",
+      "mutation": "WT",
+      "pdb_file": "receptors/WT_9WTY_9wtx_split.pdb",
+      "num_chains": 2,
+      "num_residues": 510,
+      "num_atoms": 8157,
+      "net_charge_e": -3.0,
+      "max_covalent_bond_A": 2.029,
+      "state_pdb": "9WTY",
+      "mut_resnum": null,
+      "description": "Cryo-EM wild-type hOCTN1 outward-open apo (PDB 9WTY, closed D165-R169-R457 latch 3.68A)"
+    },
+    "R457S_9WTY": {
+      "variant_id": "R457S_9WTY",
+      "mutation": "ARG-457-SER",
+      "pdb_file": "receptors/R457S_9WTY_9wtx_split.pdb",
+      "num_chains": 2,
+      "num_residues": 510,
+      "num_atoms": 8144,
+      "net_charge_e": -4.0,
+      "max_covalent_bond_A": 2.029,
+      "state_pdb": "9WTY",
+      "mut_resnum": 457,
+      "description": "Uncharacterized ClinVar VUS directly mutating closed D165-R169-R457 cytoplasmic latch in outward-open 9WTY (score=8.45)"
+    }
+  },
+  "ligands": {
+    "ERGOTHIONEINE_CRYO": {
+      "lig_id": "ERGOTHIONEINE_CRYO",
+      "sdf_file": "ligands/ERGOTHIONEINE_CRYO.sdf",
+      "smiles_ph74": "C[N+](C)(C)[C@@H](Cc1c[nH]c(=S)[nH]1)C(=O)[O-]",
+      "expected_charge": 0,
+      "actual_charge": 0,
+      "num_heavy_atoms": 15,
+      "num_total_atoms": 30,
+      "heavy_centroid_A": [
+        138.204,
+        130.927,
+        133.772
+      ],
+      "role": "Positive_Cryo_Substrate"
+    },
+    "MEBENDAZOLE": {
+      "lig_id": "MEBENDAZOLE",
+      "sdf_file": "ligands/MEBENDAZOLE.sdf",
+      "smiles_ph74": "COC(=O)Nc1nc2ccc(C(=O)c3ccccc3)cc2[nH]1",
+      "expected_charge": 0,
+      "actual_charge": 0,
+      "num_heavy_atoms": 22,
+      "num_total_atoms": 35,
+      "heavy_centroid_A": [
+        143.19,
+        129.172,
+        130.901
+      ],
+      "role": "Positive_Benchmark_Drug_KD_2.48nM"
+    },
+    "FUROSEMIDE": {
+      "lig_id": "FUROSEMIDE",
+      "sdf_file": "ligands/FUROSEMIDE.sdf",
+      "smiles_ph74": "NS(=O)(=O)c1cc(C(=O)[O-])c(NCc2ccco2)cc1Cl",
+      "expected_charge": -1,
+      "actual_charge": -1,
+      "num_heavy_atoms": 21,
+      "num_total_atoms": 31,
+      "heavy_centroid_A": [
+        140.203,
+        130.533,
+        131.681
+      ],
+      "role": "Negative_Anion_Control"
+    },
+    "ERGOTHIONEINE_CATION": {
+      "lig_id": "ERGOTHIONEINE_CATION",
+      "sdf_file": "ligands/ERGOTHIONEINE_CATION.sdf",
+      "smiles_ph74": "C[N+](C)(C)[C@@H](Cc1c[nH]c(=S)[nH]1)C(=O)O",
+      "expected_charge": 1,
+      "actual_charge": 1,
+      "num_heavy_atoms": 15,
+      "num_total_atoms": 31,
+      "heavy_centroid_A": [
+        143.675,
+        126.933,
+        128.759
+      ],
+      "role": "Negative_Wrong_Ionization_Plus1"
+    },
+    "TRIGONELLINE": {
+      "lig_id": "TRIGONELLINE",
+      "sdf_file": "ligands/TRIGONELLINE.sdf",
+      "smiles_ph74": "C[n+]1cccc(C(=O)[O-])c1",
+      "expected_charge": 0,
+      "actual_charge": 0,
+      "num_heavy_atoms": 10,
+      "num_total_atoms": 17,
+      "heavy_centroid_A": [
+        138.561,
+        131.608,
+        135.454
+      ],
+      "role": "Prospective_Dietary_Coffee_Zwitterion"
+    },
+    "FEXOFENADINE": {
+      "lig_id": "FEXOFENADINE",
+      "sdf_file": "ligands/FEXOFENADINE.sdf",
+      "smiles_ph74": "CC(C)(C(=O)[O-])c1ccc([C@H](O)CCC[N@H+]2CC[C@@H](C(O)(c3ccccc3)c3ccccc3)CC2)cc1",
+      "expected_charge": 0,
+      "actual_charge": 0,
+      "num_heavy_atoms": 37,
+      "num_total_atoms": 76,
+      "heavy_centroid_A": [
+        141.209,
+        130.898,
+        132.159
+      ],
+      "role": "Prospective_ModC_Rank1_Antihistamine"
+    },
+    "FLUOXETINE": {
+      "lig_id": "FLUOXETINE",
+      "sdf_file": "ligands/FLUOXETINE.sdf",
+      "smiles_ph74": "C[NH2+]CC[C@@H](Oc1ccc(C(F)(F)F)cc1)c1ccccc1",
+      "expected_charge": 1,
+      "actual_charge": 1,
+      "num_heavy_atoms": 22,
+      "num_total_atoms": 41,
+      "heavy_centroid_A": [
+        139.134,
+        129.742,
+        132.173
+      ],
+      "role": "Prospective_ModC_Rank2_SSRI"
+    },
+    "DONEPEZIL": {
+      "lig_id": "DONEPEZIL",
+      "sdf_file": "ligands/DONEPEZIL.sdf",
+      "smiles_ph74": "COc1cc2c(cc1OC)C(=O)[C@@H](C[C@H]1CC[N@H+](Cc3ccccc3)CC1)C2",
+      "expected_charge": 1,
+      "actual_charge": 1,
+      "num_heavy_atoms": 28,
+      "num_total_atoms": 58,
+      "heavy_centroid_A": [
+        140.762,
+        129.115,
+        131.573
+      ],
+      "role": "Prospective_ModC_Alzheimers_AChEi"
+    },
+    "FLUBENDAZOLE": {
+      "lig_id": "FLUBENDAZOLE",
+      "sdf_file": "ligands/FLUBENDAZOLE.sdf",
+      "smiles_ph74": "COC(=O)Nc1nc2ccc(C(=O)c3ccc(F)cc3)cc2[nH]1",
+      "expected_charge": 0,
+      "actual_charge": 0,
+      "num_heavy_atoms": 23,
+      "num_total_atoms": 35,
+      "heavy_centroid_A": [
+        143.381,
+        129.317,
+        131.122
+      ],
+      "role": "Prospective_ModC_Benzimidazole_MBZ_Analog"
+    },
+    "METFORMIN": {
+      "lig_id": "METFORMIN",
+      "sdf_file": "ligands/METFORMIN.sdf",
+      "smiles_ph74": "CN(C)C(=N)NC(N)=[NH2+]",
+      "expected_charge": 1,
+      "actual_charge": 1,
+      "num_heavy_atoms": 9,
+      "num_total_atoms": 21,
+      "heavy_centroid_A": [
+        137.56,
+        128.488,
+        129.504
+      ],
+      "role": "Prospective_ModC_Hydrophilic_Biguanide_StressTest"
+    }
+  },
+  "jobs": [
+    {
+      "job_id": "WT__ERGOTHIONEINE_CRYO",
+      "panel": "Ligand_Stability",
+      "state_pdb": "9WTX",
+      "receptor_id": "WT",
+      "ligand_id": "ERGOTHIONEINE_CRYO",
+      "mut_resnum": null,
+      "role": "Positive_Cryo_Substrate",
+      "ligand_charge": 0
+    },
+    {
+      "job_id": "WT__MEBENDAZOLE",
+      "panel": "Ligand_Stability",
+      "state_pdb": "9WTX",
+      "receptor_id": "WT",
+      "ligand_id": "MEBENDAZOLE",
+      "mut_resnum": null,
+      "role": "Positive_Benchmark_Drug_KD_2.48nM",
+      "ligand_charge": 0
+    },
+    {
+      "job_id": "WT__FUROSEMIDE",
+      "panel": "Ligand_Stability",
+      "state_pdb": "9WTX",
+      "receptor_id": "WT",
+      "ligand_id": "FUROSEMIDE",
+      "mut_resnum": null,
+      "role": "Negative_Anion_Control",
+      "ligand_charge": -1
+    },
+    {
+      "job_id": "WT__ERGOTHIONEINE_CATION",
+      "panel": "Ligand_Stability",
+      "state_pdb": "9WTX",
+      "receptor_id": "WT",
+      "ligand_id": "ERGOTHIONEINE_CATION",
+      "mut_resnum": null,
+      "role": "Negative_Wrong_Ionization_Plus1",
+      "ligand_charge": 1
+    },
+    {
+      "job_id": "WT__TRIGONELLINE",
+      "panel": "Ligand_Stability",
+      "state_pdb": "9WTX",
+      "receptor_id": "WT",
+      "ligand_id": "TRIGONELLINE",
+      "mut_resnum": null,
+      "role": "Prospective_Dietary_Coffee_Zwitterion",
+      "ligand_charge": 0
+    },
+    {
+      "job_id": "WT__FEXOFENADINE",
+      "panel": "Ligand_Stability",
+      "state_pdb": "9WTX",
+      "receptor_id": "WT",
+      "ligand_id": "FEXOFENADINE",
+      "mut_resnum": null,
+      "role": "Prospective_ModC_Rank1_Antihistamine",
+      "ligand_charge": 0
+    },
+    {
+      "job_id": "WT__FLUOXETINE",
+      "panel": "Ligand_Stability",
+      "state_pdb": "9WTX",
+      "receptor_id": "WT",
+      "ligand_id": "FLUOXETINE",
+      "mut_resnum": null,
+      "role": "Prospective_ModC_Rank2_SSRI",
+      "ligand_charge": 1
+    },
+    {
+      "job_id": "WT__DONEPEZIL",
+      "panel": "Ligand_Stability",
+      "state_pdb": "9WTX",
+      "receptor_id": "WT",
+      "ligand_id": "DONEPEZIL",
+      "mut_resnum": null,
+      "role": "Prospective_ModC_Alzheimers_AChEi",
+      "ligand_charge": 1
+    },
+    {
+      "job_id": "WT__FLUBENDAZOLE",
+      "panel": "Ligand_Stability",
+      "state_pdb": "9WTX",
+      "receptor_id": "WT",
+      "ligand_id": "FLUBENDAZOLE",
+      "mut_resnum": null,
+      "role": "Prospective_ModC_Benzimidazole_MBZ_Analog",
+      "ligand_charge": 0
+    },
+    {
+      "job_id": "WT__METFORMIN",
+      "panel": "Ligand_Stability",
+      "state_pdb": "9WTX",
+      "receptor_id": "WT",
+      "ligand_id": "METFORMIN",
+      "mut_resnum": null,
+      "role": "Prospective_ModC_Hydrophilic_Biguanide_StressTest",
+      "ligand_charge": 1
+    },
+    {
+      "job_id": "I306T__ERGOTHIONEINE_CRYO",
+      "panel": "Mutant_Holo_Dynamics",
+      "state_pdb": "9WTX",
+      "receptor_id": "I306T",
+      "ligand_id": "ERGOTHIONEINE_CRYO",
+      "mut_resnum": 306,
+      "role": "Experimental preserved neutral control (96% WT ET uptake, Stage 0)",
+      "ligand_charge": 0
+    },
+    {
+      "job_id": "L503F__ERGOTHIONEINE_CRYO",
+      "panel": "Mutant_Holo_Dynamics",
+      "state_pdb": "9WTX",
+      "receptor_id": "L503F",
+      "ligand_id": "ERGOTHIONEINE_CRYO",
+      "mut_resnum": 503,
+      "role": "Experimental impaired calibration anchor (rs1050152, 11.8% WT ET uptake)",
+      "ligand_charge": 0
+    },
+    {
+      "job_id": "Q207R__ERGOTHIONEINE_CRYO",
+      "panel": "Mutant_Holo_Dynamics",
+      "state_pdb": "9WTX",
+      "receptor_id": "Q207R",
+      "ligand_id": "ERGOTHIONEINE_CRYO",
+      "mut_resnum": 207,
+      "role": "Uncharacterized direct ET pocket hit (d_ET=3.36A, score=3.25)",
+      "ligand_charge": 0
+    },
+    {
+      "job_id": "M344K__ERGOTHIONEINE_CRYO",
+      "panel": "Mutant_Holo_Dynamics",
+      "state_pdb": "9WTX",
+      "receptor_id": "M344K",
+      "ligand_id": "ERGOTHIONEINE_CRYO",
+      "mut_resnum": 344,
+      "role": "Uncharacterized SAS-enriched (AF 0.66%, 9 hom) ClinVar-Benign discordant TM7 core (score=5.90)",
+      "ligand_charge": 0
+    },
+    {
+      "job_id": "WT_9WTY__APO_LATCH",
+      "panel": "Outward_9WTY_Latch_Dynamics",
+      "state_pdb": "9WTY",
+      "receptor_id": "WT_9WTY",
+      "ligand_id": null,
+      "mut_resnum": null,
+      "role": "Cryo-EM wild-type hOCTN1 outward-open apo (PDB 9WTY, closed D165-R169-R457 latch 3.68A)",
+      "ligand_charge": 0
+    },
+    {
+      "job_id": "R457S_9WTY__APO_LATCH",
+      "panel": "Outward_9WTY_Latch_Dynamics",
+      "state_pdb": "9WTY",
+      "receptor_id": "R457S_9WTY",
+      "ligand_id": null,
+      "mut_resnum": 457,
+      "role": "Uncharacterized ClinVar VUS directly mutating closed D165-R169-R457 cytoplasmic latch in outward-open 9WTY (score=8.45)",
+      "ligand_charge": 0
+    }
+  ]
+}

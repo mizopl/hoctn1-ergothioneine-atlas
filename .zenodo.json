@@ -1,0 +1,44 @@
+{
+  "title": "hOCTN1 (SLC22A4) Cryo-EM 9WTX/9WTY Structural Pharmacogenetics, Non-Coding Splicing, and Dual-State Drug-Competition Atlas (v1.0.0)",
+  "upload_type": "software",
+  "description": "Open-science computational atlas integrating the September 2026 cryo-EM structures of the human ergothioneine transporter hOCTN1 (SLC22A4; inward-open holo PDB 9WTX and outward-open apo PDB 9WTY; Nature Communications 2026, DOI 10.1038/s41467-026-77727-2) with population genetics (gnomAD v4, ClinVar), cis-regulatory and splicing attribution (GTEx v10, Google DeepMind AlphaGenome / GENCODE v46), dual-state competitive docking (ChEMBL 37 + 70 FDA/dietary compounds), and 240 ns of explicit-solvent OpenMM molecular dynamics (including n = 3 independent random-velocity replicates on four lead systems). Limitations first: all outputs are falsifiable in silico hypotheses intended for bench validation (HEK293-hOCTN1 uptake, minigene splicing, cohort genotyping) and never clinical or dosing advice; MD trajectories use soft outer-TM scaffold restraints in an explicit water box rather than a full POPC lipid bilayer and omit co-transported Na+ ions; 52 unresolved disordered-loop/C-tail missense variants remain unscored. Includes standalone <1 s offline verification oracle (verify.py with --corrupt negative control) and a 21-page monochrome technical dossier PDF.",
+  "creators": [
+    {
+      "name": "we* (@mizopl)",
+      "affiliation": "Independent (https://github.com/mizopl/we-star)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "hOCTN1",
+    "SLC22A4",
+    "ergothioneine",
+    "cryo-EM",
+    "PDB 9WTX",
+    "PDB 9WTY",
+    "pharmacogenetics",
+    "AlphaGenome",
+    "molecular dynamics",
+    "OpenMM",
+    "virtual screening",
+    "PoseBusters",
+    "reproducible science"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41467-026-77727-2",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/mizopl/we-star",
+      "relation": "isPartOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://clinicaltrials.gov/study/NCT07451496",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ]
+}
