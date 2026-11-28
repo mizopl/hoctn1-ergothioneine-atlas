@@ -1,5 +1,7 @@
 # hOCTN1 (`SLC22A4`) Structural Pharmacogenetics, Non-Coding Regulation & Drug-Competition Atlas
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24634032.svg)](https://doi.org/10.5281/zenodo.24634032)
+
 **Limitations First: Scope, Methodological Boundaries, and Non-Clinical Notice**
 
 This open-science computational atlas integrates the `2026-09-23` cryo-EM structures of the human ergothioneine transporter `hOCTN1` (`SLC22A4`, `UniProt Q9H015`: inward-open holo `PDB 9WTX` and outward-open apo `PDB 9WTY`; *Nature Communications* 2026, `DOI 10.1038/s41467-026-77727-2`, `PMID 42875455`) with population genetics (`gnomAD v4`, `ClinVar`), cis-regulatory and splicing modeling (`GTEx v10`, Google DeepMind `AlphaGenome` / `GENCODE v46`), dual-state competitive docking (`ChEMBL 37` + FDA drugs and dietary metabolites), and `24 x 10 ns = 240 ns` explicit-solvent `OpenMM` molecular dynamics (including `n = 3` independent random-velocity replicates on four lead mechanistic systems). Six explicit boundaries apply to every claim in this repository:

@@ -3,6 +3,7 @@ message: "If you use these computational hypotheses, calibrated docking/MD table
 type: software
 title: "hOCTN1 (SLC22A4) Cryo-EM 9WTX/9WTY Structural Pharmacogenetics, Non-Coding Splicing, and Dual-State Drug-Competition Atlas"
 version: "1.0.0"
+doi: "10.5281/zenodo.24634032"
 date-released: "2026-11-28"
 authors:
   - name: "we* (@mizopl)"
