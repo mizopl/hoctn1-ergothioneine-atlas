@@ -1,0 +1,45 @@
+# In-Sample Calibration Details & AlphaGenome Reference Links
+
+This companion document holds the full Track 1-4 in-sample calibration table, simulation setup notes, and direct Google DeepMind AlphaGenome Atlas and Track Predictions URLs referenced from [`README.md`](../README.md).
+
+## 1. Track 1-4 In-Sample Calibration Cohorts
+
+Before scoring uncharacterized human variants or prospective drugs, four in-sample calibration cohorts were checked against permutation nulls (`10,000` shuffles). There is **no held-out cross-validation split on Track 2 or Track 3**: Track 2 (`n = 26` mutants) uses `17` hand-chosen biophysical weights/cutoffs parameterized directly on those `26` known variants, and Track 3 (`n = 41` ChEMBL compounds, `12` positives) uses `8` hand-chosen electrostatic/Born constants calibrated on that same cohort.
+
+| Track | Calibration Anchor & Dataset | Naive Baseline | In-Sample Hand-Parameterized Heuristic | Negative / Null Control |
+| :--- | :--- | :--- | :--- | :--- |
+| **Track 1: Structure & Redock** | Cryo-EM `PDB 9WTX` (`LW8` ET) + `Mebendazole` (`KD = 2.48 nM`) | Raw Vinardo Mode 1 (`6.84 A`, wrong orientation) | **`0.532 A` heavy RMSD**, `PoseBusters 28/28`, `d(R469) = 2.70 A`, `-4.985` / `-6.716 kcal/mol` | `4/4` negatives strictly worse (`-4.588` to `-3.190`: off-site `+25 A`, `+1` ET cation, Penicillin G, dodecane) |
+| **Track 2: Mutagenesis** | *Nature Comm.* 2026 (`n = 18`) + human SNPs (`n = 26`, incl. `L503F`, `D165G`, `I306T`) | 1D holo pocket distance (`AUROC = 0.538`) | Two-state `9WTX + 9WTY` H-bond/latch + CTD rocker: **`AUROC = 0.9714`** (`n = 26`), **`0.9643`** (`n = 18`) | `p_perm < 0.0001`; `L503F (1.482) > I306T (0.871)`; continuous `rho = 0.390` (modest, `n = 17`) |
+| **Track 3: Drug & Decoy Enrichment** | `ChEMBL 37` (`CHEMBL2073668`) actives (`n = 12`) vs. exp inactives (`n = 10`) + decoys (`n = 19`) | Raw Vinardo (`AUROC = 0.454`, inactive anion Oxaprozin at `-7.295`) | 3D Cation-Pi + Formal Screened Coulomb + Born Desolvation: **`AUROC = 0.9052`** (`EF10% = 3.417`, `PR-AUC = 0.841`) | Exp-only `n = 22` **`AUROC = 0.9083`**, `p_perm < 0.0001`; Oxaprozin penalized to `-5.681` |
+| **Track 4: Regulatory & Splicing** | `AlphaGenome` AVI vs. `GTEx v10` `SLC22A4` eQTLs (`n = 20`) + canonical splice (`n = 10`) | Exome-bait `+/-50 bp` controls (`AUROC = 0.275` splicing confounder) | Canonical splice **`AUROC = 1.0000`** (mean `Phred 28.86`); combined functional **`0.6413`** (`p = 0.0368`) | `25` deep-intronic `MAF >= 1%` (`>=300 bp`) non-eQTLs (mean `4.21`, ceiling `10.47`); marginal LD eQTLs null (`0.462`) |
+
+Calibration data files live in [`data/`](../data/) (`track1_controls.json`, `track2_calibration.json`, `track3_calibration.json`, `track4_calibration.json`, `track4_cohort.json`).
+
+## 2. Explicit-Solvent Molecular Dynamics Setup
+
+- **Force fields & solvent:** `AMBER ff14SB` (protein), `OpenFF Sage 2.2.0` with `AmberTools AM1-BCC` partial charges (ligands), `TIP3P` water box with `0.15 M NaCl` (`~57,400` atoms per system).
+- **Scaffold restraints:** Soft harmonic C-alpha restraints (`1.0 kcal/mol/A^2`) on outer transmembrane scaffold residues (`> 12 A` from ligand, `> 10 A` from mutant, outside cytoplasmic latch zones `160-174`, `222-234`, `452-465`). No explicit `POPC` lipid bilayer and no co-transported `Na+` ions are included.
+- **Sampling:** `16 x 10 ns` initial dual-state / ligand panel (`bet2_dynamics/`) plus `8 x 10 ns` additional random-velocity replicates (`seeds 102, 103` alongside `seed 42` in `bet3_replicates/`, `342-380 ns/day` on NVIDIA `L4` CUDA) yielding `24 x 10 ns` trajectories total (`n = 3 x 10 ns` on `WT + ET`, `R457S` apo `9WTY`, `Q207R + ET`, and `M344K + ET`; `n = 1` reference on `WT_9WTY` apo).
+
+## 3. AlphaGenome Atlas & Track Predictions URLs (`GENCODE v46` / `GRCh38`)
+
+- **Locus view (`SLC22A4`, `5q31`):** [SLC22A4 Locus Atlas View](https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132244394-132394190&m=locus&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562)
+- **`rs270601` (`chr5:132321304:T>C`, intron-3 enhancer, `DNase = 1.226`, `TopGene = SLC22A4`):** [Variant Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132321304:T%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562)
+- **`rs162887` (`chr5:132293472:A>G`, `-922 bp` promoter, `Phred = 13.50`, `TopGene = SLC22A4`):** [Variant Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132293472:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562)
+- **`rs2304081` (`chr5:132331855:G>A`, `c.1046+5G>A`, `AVI Phred = 24.66`, `SPLICE_JUNCTIONS = 2.67`, `RNA_SEQ = -0.203`):**
+  - [Variant Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr5:132331855:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562)
+  - [Track Predictions](https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132331855:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132331855:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132331850:132334717,chr5:132331855:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132331855:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132331855:G%3EA:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190)
+- **`c.393+1G>A` (`chr5:132295010:G>A`, exon-1 donor VUS, `Phred = 33.36`, `RNA = -1.34`):**
+  - [Track Predictions](https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132295010:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132295010:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132295009:132312160,chr5:132295010:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132295010:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132295010:G%3EA:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190)
+- **`c.393G>A` (`chr5:132295009:G>A`, unannotated synonymous exon-1 terminal, `Phred = 30.90`, `RNA = -1.15`):**
+  - [Track Predictions](https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132295009:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132295009:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132295009:132312160,chr5:132295009:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132295009:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132295009:G%3EA:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190)
+- **`c.1445-11G>A` (`chr5:132340554:G>A`, cryptic-acceptor-activating VUS, `Phred = 22.52`, `SplJ = 7.72`):**
+  - [Track Predictions](https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr5:132340554:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ,section:DNASE,section:CHIP_TF&scores=chr5:132340554:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:132336000:132340564,chr5:132340554:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000197208.6:0:0,chr5:132340554:G%3EA:RNA_SEQ:UBERON:0013756%20gtex%20Whole_Blood%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000072682.20:0:0,chr5:132340554:G%3EA:CHIP_TF:CL:0000062%20TF%20ChIP-seq%20CTCF:Unstranded:None:None:None&i=chr5:132294393-132344190)
+
+## 4. Figures (`figures/`)
+
+All four figures are saved in paired Light and Dark SVG and 2400px PNG formats via [`figures/build_figures.py`](../figures/build_figures.py):
+- **Figure 1 (In-Sample Calibration):** [Light SVG](../figures/fig1_stage0_calibration_light.svg) | [Dark SVG](../figures/fig1_stage0_calibration_dark.svg)
+- **Figure 2 (Pharmacogenetics & `n = 3` Mutant MD):** [Light SVG](../figures/fig2_pharmacogenetics_n3_md_light.svg) | [Dark SVG](../figures/fig2_pharmacogenetics_n3_md_dark.svg)
+- **Figure 3 (`5q31` AlphaGenome Regulatory & Splicing Atlas):** [Light SVG](../figures/fig3_5q31_alphagenome_regulatory_light.svg) | [Dark SVG](../figures/fig3_5q31_alphagenome_regulatory_dark.svg)
+- **Figure 4 (Dual-State Drug Competition & `10 ns` MD):** [Light SVG](../figures/fig4_dualstate_drug_competition_md_light.svg) | [Dark SVG](../figures/fig4_dualstate_drug_competition_md_dark.svg)
