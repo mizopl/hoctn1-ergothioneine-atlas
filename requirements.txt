@@ -1,0 +1,15 @@
+# Environment dependencies for hOCTN1 (SLC22A4) Ergothioneine Atlas
+# Standalone offline check (verify.py) requires Python 3.10+ stdlib only.
+# Figure generation & ROC/AUC checks:
+numpy>=1.26,<3
+matplotlib>=3.8
+scikit-learn>=1.4
+
+# Optional: GPU docking & OpenMM MD trajectory regeneration (Colab T4/L4):
+# openmm>=8.1
+# openmmforcefields>=0.14
+# openff-toolkit>=0.16
+# pdbfixer>=1.9
+# rdkit>=2024.3
+# meeko>=0.5
+# posebusters>=0.3

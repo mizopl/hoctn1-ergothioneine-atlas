@@ -4,51 +4,47 @@
 
 **Limitations First: Scope, Methodological Boundaries, and Non-Clinical Notice**
 
-This open-science computational atlas integrates the `2026-09-23` cryo-EM structures of the human ergothioneine transporter `hOCTN1` (`SLC22A4`, `UniProt Q9H015`: inward-open holo `PDB 9WTX` and outward-open apo `PDB 9WTY`; *Nature Communications* 2026, `DOI 10.1038/s41467-026-77727-2`, `PMID 42875455`) with population genetics (`gnomAD v4`, `ClinVar`), cis-regulatory and splicing modeling (`GTEx v10`, Google DeepMind `AlphaGenome` / `GENCODE v46`), dual-state competitive docking (`ChEMBL 37` + FDA drugs and dietary metabolites), and `24 x 10 ns = 240 ns` explicit-solvent `OpenMM` molecular dynamics (including `n = 3` independent random-velocity replicates on four lead mechanistic systems). Six explicit boundaries apply to every claim in this repository:
+This open-science computational atlas integrates the `2026-09-23` cryo-EM structures of the human ergothioneine transporter `hOCTN1` (`SLC22A4`, `UniProt Q9H015`: inward-open holo `PDB 9WTX` and outward-open apo `PDB 9WTY`; *Nature Communications* 2026, `DOI 10.1038/s41467-026-77727-2`, `PMID 42875455`) with population genetics (`gnomAD v4`, `ClinVar`), cis-regulatory and splicing modeling (`GTEx v10`, Google DeepMind `AlphaGenome` / `GENCODE v46`), dual-state competitive docking (`ChEMBL 37` + FDA drugs and dietary metabolites), and `24 x 10 ns` explicit-solvent `OpenMM` molecular dynamics (including `n = 3` independent random-velocity replicates on four lead mechanistic systems). Seven explicit boundaries apply to every claim in this repository:
 
 1. **Strictly falsifiable wet-lab hypotheses, never clinical or dosing advice:** Every variant score, splicing prediction, and drug-competition candidate is a mechanistic hypothesis designed for experimental testing (`[3H]`/LC-MS ergothioneine uptake, minigene splicing, or cohort genotyping). Nothing in this repository constitutes medical, diagnostic, prescribing, or supplement-dosing advice.
-2. **Explicit-solvent water box with outer-TM scaffold restraints, not a full lipid bilayer:** All `24 x 10 ns` `OpenMM` trajectories (`AMBER ff14SB`, `OpenFF Sage 2.2.0`, `AmberTools AM1-BCC`, `TIP3P + 0.15 M NaCl`) employ soft harmonic C-alpha restraints (`1.0 kcal/mol/A^2`) on outer transmembrane scaffold residues (`>12 A` from ligand, `>10 A` from mutant, outside cytoplasmic latch zones `160-174`, `222-234`, `452-465`) rather than an explicit `POPC` membrane bilayer, and do not model co-transported `Na+` ions or millisecond alternating-access transitions.
-3. **Bimodal inward-open wild-type substrate mobility (`n = 3`):** Across three independent `10 ns` seeds (`42, 102, 103`), wild-type `9WTX` + ergothioneine (`EC50 ~ 40 uM` endogenous substrate in its cytoplasmic-release conformation) shows `RMSD_start = 3.024 +/- 1.254 A` (`2.556, 2.071, 4.444 A`), `COM drift = 2.492 +/- 1.386 A`, and `R469` salt-bridge occupancy `45.8 +/- 42.8%` (`36.5%, 92.5%, 8.5%`). For `R457S` outward-open latch simulations (`9WTY`), mutant replicates are `n = 3` compared against a single `n = 1` wild-type `9WTY` reference (`100.0%` closed, `2.788 A`).
-4. **Short equilibrium MD cannot estimate anion entry barriers:** Pre-placed anionic `Furosemide` (`-1`) remained kinetically trapped on `R469+` over `10 ns` (`COM = 1.006 A`, `R469 = 90.0%`, `11.8` pocket waters), demonstrating that short equilibrium MD tests local pose retention rather than entry desolvation free energy. Anion rejection relies on the calibrated Born/electrostatic scoring function (`4/4` external anions rejected `> -4.5 kcal/mol` on `9WTY`, `Stage 0` `AUROC = 0.9052`), and rigorous binding free energies require enhanced sampling (`PMF`/`FEP`).
-5. **Structural coverage and continuous kinetic ceilings:** `51/551` residues (central intracellular loop `315-334` and C-terminal tail `521-551`) are unresolved in `PDB 9WTX` and remain unscored (`52` missense variants excluded); `7` C-terminal boundary-fringe variants (`pos >= 515`) are flagged separately. Two-state structural physics separates binary impaired vs. preserved mutants (`AUROC = 0.9714`, `n = 26`), whereas continuous uptake rank correlation (`Spearman rho = 0.390`, `n = 17`) and rigid `Mebendazole` `ddG` correlation (`rho = -0.055`, `n = 10`) are modest.
-6. **Static regulatory reference and LD limits:** `AlphaGenome` predicts DNA-to-RNA/splicing/chromatin effects on static reference biosamples and does not model stimulus-inducible transcription factors (for example inflammatory `RUNX1`/`NF-kB`), post-transcriptional mRNA decay, or ER trafficking. Un-finemapped marginal `5q31/IBD5` `GTEx` eQTLs yield null separation (`AUROC = 0.462`) because linkage disequilibrium tags neutral passengers.
+2. **In-sample hand-parameterized heuristics (NO held-out validation split on Track 2 or Track 3):** Track 2 (`AUROC = 0.9714` on `n = 26` mutants) uses `17` hand-chosen biophysical weights/cutoffs parameterized directly on those `26` known variants, and Track 3 (`AUROC = 0.9052` on `n = 41` ChEMBL compounds, `12` positives) uses `8` hand-chosen electrostatic/Born constants calibrated on that same cohort. Neither track was evaluated via cross-validation or on an independent held-out mutant/drug split; treat both as **in-sample parameterized physics heuristics**, not out-of-sample ML benchmarks.
+3. **Explicit-solvent water box with outer-TM scaffold restraints, not a full lipid bilayer:** All `24 x 10 ns` `OpenMM` trajectories (`AMBER ff14SB`, `OpenFF Sage 2.2.0`, `AmberTools AM1-BCC`, `TIP3P + 0.15 M NaCl`) employ soft harmonic C-alpha restraints (`1.0 kcal/mol/A^2`) on outer transmembrane scaffold residues (`>12 A` from ligand, `>10 A` from mutant, outside cytoplasmic latch zones `160-174`, `222-234`, `452-465`) rather than an explicit `POPC` membrane bilayer, and do not model co-transported `Na+` ions or millisecond alternating-access transitions. Thus TM7 hydration findings (`M344K`) require explicit-membrane `POPC` confirmation.
+4. **Bimodal inward-open wild-type substrate mobility (`n = 3`) & `n = 1` outward-open reference:** Across three independent `10 ns` seeds (`42, 102, 103`), wild-type `9WTX` + ergothioneine (`EC50 ~ 40 uM` endogenous substrate in its cytoplasmic-release conformation) shows `RMSD_start = 3.024 +/- 1.254 A` (`2.556, 2.071, 4.444 A`), `COM drift = 2.492 +/- 1.386 A`, and `R469` salt-bridge occupancy `45.8 +/- 42.8%` (`36.5%, 92.5%, 8.5%`). Consequently, `Q207R` `R469` occupancy (`23.0 +/- 18.7%`) overlaps wild-type replicate variance and is not statistically separated on `R469` contact alone. For `R457S` outward-open latch simulations (`9WTY`), mutant replicates are `n = 3` compared against a single `n = 1` wild-type `9WTY` reference (`100.0%` closed, `2.788 A`).
+5. **Short equilibrium MD cannot estimate anion entry barriers:** Pre-placed anionic `Furosemide` (`-1`) remained kinetically trapped on `R469+` over `10 ns` (`COM = 1.006 A`, `R469 = 90.0%`, `11.8` pocket waters), demonstrating that short equilibrium MD tests local pose retention rather than entry desolvation free energy. Anion rejection relies on the in-sample Born/electrostatic scoring function (`4/4` external anions rejected `> -4.5 kcal/mol` on `9WTY`), and rigorous binding free energies require enhanced sampling (`PMF`/`FEP`).
+6. **Structural coverage and continuous kinetic ceilings:** `51/551` residues (central intracellular loop `315-334` and C-terminal tail `521-551`) are unresolved in `PDB 9WTX` and remain unscored (`52` missense variants excluded); `7` C-terminal boundary-fringe variants (`pos >= 515`) are flagged separately. Continuous uptake rank correlation (`Spearman rho = 0.390`, `n = 17`) and rigid `Mebendazole` `ddG` correlation (`rho = -0.055`, `n = 10`) are modest.
+7. **Static regulatory reference and LD limits:** `AlphaGenome` predicts DNA-to-RNA/splicing/chromatin effects on static reference biosamples and does not model stimulus-inducible transcription factors (`RUNX1`/`NF-kB`), post-transcriptional mRNA decay, or ER trafficking. Un-finemapped marginal `5q31/IBD5` `GTEx` eQTLs yield null separation (`AUROC = 0.462`) because linkage disequilibrium tags neutral passengers.
 
 ---
 
-## One-Command Cold Verification
+## Reproducibility & Stored Data Consistency
 
-**Central File:** [`verify.py`](./verify.py) (standalone offline verification oracle, zero network calls, `< 1 s` runtime, `Tier B` local reproducible certificate suite).
+**Note on scope:** [`verify.py`](./verify.py) checks internal consistency between the stored CSV/JSON tables and frozen input snapshots (`< 1 s`, zero network calls). It **does not re-run OpenMM molecular dynamics, AutoDock Vina docking, or AlphaGenome queries**, and file integrity checks do not constitute biological or physical validation.
 
 ```bash
-# Verify all offline snapshots, 4-track Stage 0 calibration controls, prospective Atlas v1,
-# dual-state 9WTY/9WTX docking, 16x10ns Phase 2 MD, and 8x10ns n=3 replicate MD:
 python3 verify.py --atlas-v1 --bet2-dynamics --bet3-replicates
-
-# Confirm adversarial mutation gate rejects corrupted invariants (must exit 1):
-python3 verify.py --atlas-v1 --bet2-dynamics --bet3-replicates --corrupt
 ```
 
-Key verified JSON manifests and SHA-256 prefixes:
-- [`data/track1_controls.json`](./data/track1_controls.json) & [`data/track2_calibration.json`](./data/track2_calibration.json) & [`data/track3_calibration.json`](./data/track3_calibration.json) & [`data/track4_calibration.json`](./data/track4_calibration.json): 4-track Stage 0 calibration controls.
-- [`atlas_v1/atlas_v1_summary.json`](./atlas_v1/atlas_v1_summary.json) (`sha256: c7daf574b8c7...`): `741` missense variants, `55` non-coding `AlphaGenome` variants, `70` FDA/dietary competitive-inhibition candidates.
-- [`bet2_dynamics/bet2_dynamics_summary.json`](./bet2_dynamics/bet2_dynamics_summary.json) (`sha256: 598a9c3696c3...`): dual-state `9WTY/9WTX` docking (`n = 26`, `rho = 0.9126`) + `16 x 10 ns = 160 ns` `OpenMM` MD.
-- [`bet3_replicates/bet3_replicates_summary.json`](./bet3_replicates/bet3_replicates_summary.json) (`sha256: 3071169be161...`): `n = 3 x 10 ns` (`+80 ns`, `240 ns` cumulative) independent random-velocity replicates (`seeds 42, 102, 103`).
+Key data directories:
+- [`data/`](./data/): Track 1–4 calibration cohorts and metrics.
+- [`atlas_v1/atlas_v1_summary.json`](./atlas_v1/atlas_v1_summary.json): `741` missense variants, `55` non-coding `AlphaGenome` variants, `70` FDA/dietary competitive-inhibition candidates.
+- [`bet2_dynamics/bet2_dynamics_summary.json`](./bet2_dynamics/bet2_dynamics_summary.json): dual-state `9WTY/9WTX` docking (`n = 26`, `rho = 0.9126`) + `16 x 10 ns` `OpenMM` MD.
+- [`bet3_replicates/bet3_replicates_summary.json`](./bet3_replicates/bet3_replicates_summary.json): `n = 3 x 10 ns` independent random-velocity replicates (`seeds 42, 102, 103`).
 
 ---
 
 ## In Plain Language
 
-Ergothioneine is a diet-derived thiol antioxidant obtained mainly from mushrooms and accumulated inside human red blood cells, bone marrow, kidney, and brain via a single dedicated membrane pump: `hOCTN1` (encoded by `SLC22A4` on chromosome `5q31`). In September 2026, cryogenic electron microscopy resolved `hOCTN1` in both its outward-open resting state (`PDB 9WTY`) and its inward-open ergothioneine-bound release state (`PDB 9WTX`). That structural pair makes it possible to inspect how human genetic variants jam the transporter's rocking mechanism and how widely prescribed medications compete for the same pocket.
+Ergothioneine is a diet-derived thiol antioxidant obtained mainly from mushrooms and accumulated inside human red blood cells, bone marrow, kidney, and brain via a single dedicated membrane pump: `hOCTN1` (encoded by `SLC22A4` on chromosome `5q31`). In September 2026, cryogenic electron microscopy resolved `hOCTN1` in both its outward-open resting state (`PDB 9WTY`) and its inward-open ergothioneine-bound release state (`PDB 9WTX`). That structural pair makes it possible to inspect how human genetic variants may perturb the transporter's rocking mechanism and how widely prescribed medications may compete for the same pocket.
 
-This atlas opens with [`verify.py`](./verify.py), which checks four positive-vs-negative calibration controls before prioritizing any uncharacterized variant or drug. Combining two-state cryo-EM geometry, `AlphaGenome` deep-learning splicing attribution, calibrated cation-pi/electrostatic docking, and `240 ns` of explicit-solvent molecular dynamics produces three main mechanistic predictions: (1) distinct human ancestries carry complementary common loss-of-function candidates (`L503F` coding at `43.0%` in non-Finnish Europeans versus intron-6 splice-donor variant `rs2304081` at `28.9%` in East Asians and TM7/TM11 variants `M344K`/`M487T` in South Asians); (2) three atomic mutation mechanisms reproduce across `n = 3` independent simulations (`R457S` outward cytoplasmic latch rupture, `Q207R` direct pocket pose disruption, and `M344K` two-fold transmembrane core water flooding); and (3) common zwitterionic and cationic drugs (`Fexofenadine`, `Ciprofloxacin`, `Cetirizine`, `Fluoxetine`, `Donepezil`) plus coffee `Trigonelline` occupy the ergothioneine pocket across inward and outward conformations, whereas hydrophilic `Metformin` is ejected by explicit water.
+Combining two-state cryo-EM geometry, `AlphaGenome` splicing attribution, in-sample parameterized cation-pi/electrostatic docking, and `24 x 10 ns` water-box explicit-solvent molecular dynamics produces three main falsifiable hypotheses for bench testing: (1) distinct human ancestries carry complementary common loss-of-function candidates (`L503F` coding at `43.0%` in non-Finnish Europeans versus intron-6 splice-donor variant `rs2304081` at `28.9%` in East Asians and TM7/TM11 variants `M344K`/`M487T` in South Asians); (2) three candidate mutation mechanisms across `n = 3 x 10 ns` water-box trajectories (`R457S` outward cytoplasmic latch rupture vs `n = 1` WT `9WTY`, `Q207R` direct pocket pose disruption with `R469` overlapping WT variance, and `M344K` two-fold TM7 water entry requiring POPC membrane confirmation); and (3) common zwitterionic and cationic drugs (`Fexofenadine`, `Ciprofloxacin`, `Cetirizine`, `Fluoxetine`, `Donepezil`) plus coffee `Trigonelline` remain in the ergothioneine pocket across `10 ns` water-box MD, whereas hydrophilic `Metformin` is ejected into bulk water.
 
 ---
 
-## 1. Stage 0 Calibration Across Four Experimental Tracks
+## 1. Stage 0 In-Sample Calibration Across Four Experimental Tracks
 
-Before scoring uncharacterized human variants or prospective drugs, every model was gated against independent experimental controls and permutation nulls (`10,000` shuffles):
+Before scoring uncharacterized human variants or prospective drugs, four in-sample calibration cohorts were checked against permutation nulls (`10,000` shuffles; **no held-out cross-validation split on Tracks 2–3**, see Limitation #2):
 
-| Track | Calibration Anchor & Dataset | Naive Baseline | Calibrated Model (0 Trained Weights) | Negative / Null Control |
+| Track | Calibration Anchor & Dataset | Naive Baseline | In-Sample Hand-Parameterized Heuristic | Negative / Null Control |
 | :--- | :--- | :--- | :--- | :--- |
 | **Track 1: Structure & Redock** | Cryo-EM `PDB 9WTX` (`LW8` ET) + `Mebendazole` (`KD = 2.48 nM`) | Raw Vinardo Mode 1 (`6.84 A`, wrong orientation) | **`0.532 A` heavy RMSD**, `PoseBusters 28/28`, `d(R469) = 2.70 A`, `-4.985` / `-6.716 kcal/mol` | `4/4` negatives strictly worse (`-4.588` to `-3.190`: off-site `+25 A`, `+1` ET cation, Penicillin G, dodecane) |
 | **Track 2: Mutagenesis** | *Nature Comm.* 2026 (`n = 18`) + human SNPs (`n = 26`, incl. `L503F`, `D165G`, `I306T`) | 1D holo pocket distance (`AUROC = 0.538`) | Two-state `9WTX + 9WTY` H-bond/latch + CTD rocker: **`AUROC = 0.9714`** (`n = 26`), **`0.9643`** (`n = 18`) | `p_perm < 0.0001`; `L503F (1.482) > I306T (0.871)`; continuous `rho = 0.390` (modest) |
@@ -178,15 +174,13 @@ All targets below are ordered for direct falsification in HEK293-hOCTN1 `[3H]`-E
 
 ```text
 .
-├── verify.py                          # Central offline verifier (--atlas-v1 --bet2-dynamics --bet3-replicates, --corrupt rc=1)
-├── PROOFER_v19_HOCTN1_DOSSIER.pdf     # 21-page illustrated monochrome scientific dossier (sha256: 64bfe1e36ee9...)
-├── data/                              # Track 1-4 calibration cohorts & calibrated metrics
+├── verify.py                          # Offline stored-data consistency script (--atlas-v1 --bet2-dynamics --bet3-replicates)
+├── data/                              # Track 1-4 in-sample calibration cohorts & metrics
 ├── raw_snapshots/                     # Frozen offline PDB 9WTX/9WTY, UniProt, gnomAD v4, ClinVar, GTEx v10, ChEMBL 37 snapshots
 ├── atlas_v1/                          # Module A (741 missense), Module B (AlphaGenome), Module C (70 drugs/dietary)
-├── bet2_dynamics/                     # Dual-state 9WTY/9WTX docking (n=26) + 16x10ns OpenMM MD + un-rotated final_pdbs/
+├── bet2_dynamics/                     # Dual-state 9WTY/9WTX docking (n=26) + 16x10ns water-box OpenMM MD + final_pdbs/
 ├── bet3_replicates/                   # 8x10ns independent random-velocity replicates (rep2 s102, rep3 s103) + n=3 summary & final_pdbs/
-├── figures/                           # Dual-theme Light/Dark SVG + 2400px PNG figures (Figs 1-4)
-└── SHA256SUMS.txt                     # SHA-256 integrity manifest for all packaged artifacts
+└── figures/                           # Dual-theme Light/Dark SVG + 2400px PNG figures (Figs 1-4)
 ```
 
 ---
@@ -198,4 +192,4 @@ All targets below are ordered for direct falsification in HEK293-hOCTN1 `[3H]`-E
 - **Pharmacology & Clinical Context:** `ChEMBL 37` (`CHEMBL2073668`), `PubChem`, `ClinicalTrials.gov` (`NCT07451496`, `NCT04257201`).
 - **Software Stack:** `AutoDock Vina 1.2.5` (`Vinardo`), `RDKit`, `Meeko`, `PoseBusters`, `OpenMM 8.1+`, `OpenFF Toolkit` / `Sage 2.2.0`, `AmberTools` (`AM1-BCC`).
 
-Engineered and verified by **we\*** (`PROOFER` powered by Gemini + `@mizopl`) · https://github.com/mizopl/we-star
+Independent computational hypothesis atlas — **we\*** (`@mizopl` + Gemini) · https://github.com/mizopl/we-star
