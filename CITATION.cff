@@ -3,11 +3,13 @@ message: "If you use these computational hypotheses, calibrated docking/MD table
 type: software
 title: "hOCTN1 (SLC22A4) Cryo-EM 9WTX/9WTY Structural Pharmacogenetics, Non-Coding Splicing, and Dual-State Drug-Competition Atlas"
 version: "1.0.0"
-doi: "10.5281/zenodo.24634032"
 date-released: "2026-11-28"
+doi: "10.5281/zenodo.24634032"
 authors:
-  - name: "we* (@mizopl)"
-    website: "https://github.com/mizopl/we-star"
+  - family-names: "mizopl"
+    alias: "we*"
+    orcid: "https://orcid.org/0009-0006-0288-4294"
+    affiliation: "Independent Researcher"
 repository-code: "https://github.com/mizopl/hoctn1-ergothioneine-atlas"
 url: "https://github.com/mizopl/hoctn1-ergothioneine-atlas"
 license: MIT
